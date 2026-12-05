@@ -23,7 +23,7 @@ How much time can AI save when estimators count and measure items from 2D constr
 | [Real-drawing protocol](benchmark/real-drawings/README.md) | Four Library of Congress drawing packages, eight planned runs, task cards, and blank logs |
 | [Synthetic benchmark](benchmark/README.md) | Practice drawings, scoring code, and a completed first-pass vision-model pilot |
 | [Research gaps](research-gaps.md) | Questions for professional trials and further source checks |
-| [Course project records](final/README.md) | Proposal, interim report, original course template, and project notes |
+| [Course project records](final/README.md) | LaTeX course report on takeoff and parcel feasibility, Overleaf package, and project milestones |
 
 ## Reproduce the paper
 
