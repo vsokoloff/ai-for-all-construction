@@ -41,4 +41,4 @@ To re-score the saved synthetic pilot, run `python3 benchmark/score.py benchmark
 
 ## Data and reuse
 
-The [published-case documentation](published-case/README.md) identifies the sources for the extracted quantities and timings. The [real-drawing packet](benchmark/real-drawings/README.md#drawing-sources) gives survey citations and Library of Congress rights guidance. The AI products have separate terms of use. A project-wide license for the team-authored material is pending.
+The [published-case documentation](published-case/README.md) identifies the sources for the extracted quantities and timings. The [real-drawing packet](benchmark/real-drawings/README.md#drawing-sources) gives survey citations and Library of Congress rights guidance. The AI products have separate terms of use. Team-authored code is available under MIT. The team's original material in the paper and specified benchmark files is available under CC BY 4.0. [License terms and file scope](LICENSE.md)
