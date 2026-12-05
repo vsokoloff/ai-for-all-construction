@@ -27,7 +27,9 @@ Marulanda and colleagues compared Togal.AI with On-Screen Takeoff on selected ar
 
 **Quantity agreement.** We used the 29 contractor–Togal.AI pairs in Sadeh and colleagues' Table 1 [3]. Signed deviation is 100 × (Togal.AI − contractor) ÷ contractor. By measurement type, we report signed and absolute deviations, exact matches, and the shares within 2%, 5%, and 10% before rounding. For the area items, we used an exploratory exact sign test that excludes ties. Its null assumes independent items and an equal chance of deviating above or below the contractor reference.
 
-**Practitioner evidence.** We used the Orascom interview to understand how a contractor planned to evaluate Bobyard and check a takeoff [6]. Two other practitioner conversations covered lot feasibility and early design [7, 13]. They inform the discussion of how operators can trace an output to its source. Vendor-published customer accounts supply additional adoption context [5, 8–9, 11–12].
+**Practitioner evidence.** We drew on three conversations. In the November 19, 2026 Orascom Construction interview, we asked about manual takeoff time, estimator checks, and the planned Bobyard pilot’s acceptance criteria. Granola notes and transcript excerpts identify the contractor but group speakers under one label, leaving the participant count and individual job titles unverified [6].
+
+Veronica Sokoloff Cortes discussed rendering and the time needed to gather parcel constraints with design practitioner Juan Carlos Gallego Patiño and Constructora Bolívar advanced analytics team member Guillermo Umaña Ramírez. The notes identify three external participants in a separate demonstration by Urbex co-founder Alejandro and technical team member Nicolás, with Umaña Ramírez participating for Constructora Bolívar. Veronica asked how the assistant used parcel context and what the proposed connector would return. We summarized both design conversations from Granola meeting notes [7, 13].
 
 ## 4. Experimental setup
 
@@ -106,13 +108,13 @@ AI-assisted takeoff can save time after checks on some bounded tasks. At Thursto
 3. Sadeh, H., Geloso, D., & Todorov, D. (2026). Testing AI accuracy in quantity takeoff. *Proceedings of the Associated Schools of Construction 62nd Annual International Conference*. [Conference paper](https://storage.googleapis.com/cm-app-90d65.firebasestorage.app/ASC_2026_Papers/paper_157.pdf)
 4. Bobyard. (n.d.). AI takeoff software for construction trades. [Product page](https://www.bobyard.com/solutions/takeoffs)
 5. Bobyard. (n.d.). Elite Landscaping customer story. [Vendor-published account](https://www.bobyard.com/customer/how-elite-landscaping-boosted-win-rate-75-percent-with-bobyard/)
-6. Orascom Construction. (November 19). Interview on quantity takeoff and a planned Bobyard pilot. Unpublished project interview and transcript excerpts supplied by the team.
-7. Gallego Patiño, J. C. (n.d.). Interview on lot feasibility and early design. Unpublished project interview notes.
+6. Orascom Construction. (2026, November 19). Interview on quantity takeoff and a planned Bobyard pilot. Unpublished Granola meeting notes and transcript excerpts.
+7. Gallego Patiño, J. C. Meeting on lot feasibility and early design. Unpublished Granola meeting notes. Meeting date unverified.
 8. Togal.AI. (n.d.). Select Painting accelerates takeoffs and wins more work with Togal.AI. [Vendor-published customer account](https://www.togal.ai/case-study/select-painting)
 9. Marden, S. (2026). How Smith & Enright transformed their bidding process with Bobyard. [Vendor-published customer interview](https://www.bobyard.com/blogs/how-smith-enright-transformed-their-bidding-process-with-bobyard)
 10. Zhao, Lin, and Na (2025). Integrating AI in construction estimation education: a comparative study of Togal AI and Bluebeam Revu 20. *European Journal of Education*. [Study and timing table](https://doi.org/10.1111/ejed.70287)
 11. Togal.AI. Coastal Construction saves $1M in first year using Togal. [Customer case and annualized figures](https://www.togal.ai/case-study/coastal-construction-case-study)
 12. Coastal Construction. Coastal Construction wins national innovation award for using A.I. on iconic real estate projects. [Contractor account and relationship to Togal](https://coastalconstruction.com/coastal-construction-wins-national-innovation-award-for-using-a-i-on-iconic-real-estate-projects/)
-13. Urbex and Constructora Bolívar. Team meeting notes on lot data, a proposed connector and planning workflows. Unpublished project notes. [Urbex public product description](https://www.urbex.com.co/)
+13. Urbex and Constructora Bolívar. Demonstration and discussion on lot data and a proposed connector. Unpublished Granola meeting notes. Meeting date unverified. [Urbex public product description](https://www.urbex.com.co/)
 14. Vogel, F., Sokoloff Cortes, V., & Sawiris, S. (2026). Synthetic quantity takeoff pilot. [Procedure and saved outputs](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark#completed-pilot)
 15. Library of Congress. Historic American Buildings Survey drawings for Matsell Cottage, 182 Zane Street, 19 Winters Lane, and the Lockmaster's House at Lock and Dam No. 11. [Survey citations and paired trial protocol](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark/real-drawings#drawing-sources)
