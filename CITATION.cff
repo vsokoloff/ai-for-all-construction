@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this study or its accompanying materials, please cite this repository."
+title: "AI-assisted quantity takeoff in construction research materials"
+type: dataset
+authors:
+  - family-names: Vogel
+    given-names: Felix
+  - family-names: Sokoloff Cortes
+    given-names: Veronica
+  - family-names: Sawiris
+    given-names: Samih
+repository-code: "https://github.com/vsokoloff/ai-for-all-construction"
+url: "https://github.com/vsokoloff/ai-for-all-construction"
+keywords:
+  - quantity takeoff
+  - construction estimating
+  - artificial intelligence
+  - preconstruction
+preferred-citation:
+  type: report
+  title: "What the Evidence Shows About AI Takeoff in Construction"
+  authors:
+    - family-names: Vogel
+      given-names: Felix
+    - family-names: Sokoloff Cortes
+      given-names: Veronica
+    - family-names: Sawiris
+      given-names: Samih
+  institution:
+    name: University of Chicago
+  year: 2026
+  url: "https://github.com/vsokoloff/ai-for-all-construction"

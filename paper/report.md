@@ -1,0 +1,118 @@
+# What the Evidence Shows About AI Takeoff in Construction
+
+Felix Vogel, Veronica Sokoloff Cortes, and Samih Sawiris  
+University of Chicago · CMSC 13000, AI for All · Autumn 2026
+
+## Abstract
+
+Estimators use construction drawings to count and measure the materials in a bid. We compared claims about two AI-assisted takeoff tools with published studies and contractor accounts, asking how much time was saved after checking and corrections. In a single-operator study, two fire station plans took 37 minutes in Togal.AI including manual adjustments, compared with 155 minutes in On-Screen Takeoff. Bobyard customers also reported faster takeoffs, with limited detail on review time. In our reanalysis of 29 published Togal.AI–contractor quantity pairs from Thurston Hall, 11 of 13 counts matched exactly and 12 of 15 areas were lower. The evidence supports time savings on specific tasks. Time through final bid approval and professional performance across projects remain open questions.
+
+**Keywords** · Quantity takeoff, construction estimating, preconstruction, artificial intelligence
+
+## 1. Introduction
+
+A quantity takeoff may count doors and fixtures, measure runs of duct or conduit, or calculate areas of finishes. Estimating adds costs, labor assumptions, and allowances to those quantities. A faster measurement step could help a team prepare a bid sooner when takeoff limits the process. Missing items, incorrect quantities, and rework can reduce the time saved.
+
+We ask two questions. How much time do AI-assisted workflows save on 2D drawings when the clock includes estimator checks and corrections? How does agreement with a reference takeoff vary for counts, lengths, and areas? We focus on Togal.AI and Bobyard. We compare timing claims with the tasks that produced them, recalculate agreement in a published project, and describe a protocol for a future paired trial.
+
+## 2. Related work
+
+Marulanda and colleagues compared Togal.AI with On-Screen Takeoff on selected architectural plans and timed manual adjustments [1]. Togal's University of Kansas summary cites the same fire-station experiment [2]. Zhao and colleagues compared Togal with Bluebeam in a classroom flooring exercise that included a checking step [10]. Sadeh and colleagues compared contractor and Togal quantities from a single project and report the paired line items [3]. Bobyard's product page and customer stories describe trade takeoff and bidding outcomes [4–5, 9]. The sources differ in operator experience, scope, and what their clocks cover.
+
+<!-- pagebreak -->
+
+## 3. Methods
+
+**Timing evidence.** For each comparison we recorded the task, baseline, and stopping point. We distinguished time to the first automated output, time including checks or manual adjustments, and time through final bid approval. A step absent from the source remains unknown. For comparisons with two reported durations we calculated time saved as 100 × (manual minutes − assisted minutes) ÷ manual minutes. We treated the Togal fire-station headline and its source study as one observation [1–2]. The review uses the team's documented sources and is descriptive. We report individual cases because they differ in scope and timing.
+
+**Quantity agreement.** We used the 29 contractor–Togal.AI pairs in Sadeh and colleagues' Table 1 [3]. For each row we calculated signed deviation as 100 × (Togal.AI − contractor) ÷ contractor. We summarized exact matches, median signed and absolute deviations, and the number of rows within illustrative absolute deviations of 2%, 5%, and 10%. We calculated threshold decisions before rounding and grouped rows by measurement type. The contractor values are a reference that can contain error.
+
+**Practitioner evidence.** We used the Orascom interview to understand how a contractor planned to evaluate Bobyard and check a takeoff [6]. Two other practitioner conversations covered lot feasibility and early design [7, 13]. They inform the discussion of how operators can trace an output to its source. Vendor-published customer accounts supply additional adoption context [5, 8–9, 11–12].
+
+## 4. Experimental setup
+
+The Thurston Hall reanalysis contains 13 counts, 15 areas, and one length from the same architectural drawing set. We analyzed the published quantities after the source study's markup checks and corrections. The source supplies no timing or correction history for the individual rows [3].
+
+The exploratory synthetic pilot used one general-purpose vision-model invocation on two generated plans. Each plan had two count, two length, and two area tasks. The drawing generator provided reference quantities. The pilot saved first-pass outputs only [14].
+
+The proposed real-drawing trial uses four Historic American Buildings Survey drawing packages [15]. Each package has six tasks and is assigned to both workflows, with different operators. Each operator uses the manual digital baseline twice and the same AI-assisted tool twice. They record setup, first pass, and review separately and save drawing locations for verification. Final checks require exact counts, areas and lengths within an illustrative 5% tolerance, and no extra or duplicate items. The protocol reports every run and compares paired times through review when both runs pass. The packet contains assignments, drawings, and blank logs.
+
+<!-- pagebreak -->
+
+## 5. Results
+
+### 5.1 Time through checks and corrections
+
+![Figure 1. Published takeoff timings and Bobyard's vendor-reported figures. The Togal fire-station headline uses the same case as the first comparison. Sources [1–2, 4–5, 10].](../published-case/figures/claim-comparison.png)
+
+The two fire station plans in Marulanda and colleagues' study took 37 minutes in Togal.AI, including manual adjustments, versus 155 minutes in On-Screen Takeoff. On the second sheet alone, initial processing took 23 seconds. The software missed a roof projection and counted some windows as doors. The corrected takeoff took 22 minutes. On two hotel plans, both workflows included adjustments. On a mostly manual ceiling plan, the authors attributed the smaller time difference to practice [1–2].
+
+In the classroom flooring study, groups using Togal averaged 38.78 minutes versus 79.70 with Bluebeam. Both totals included a simulated change order and a check-and-sum step that averaged 4.15 versus 8.90 minutes. The accuracy difference was inconclusive [10, Table 1].
+
+Bobyard advertises a 50–90% time saving that it says varies with trade, drawing quality, and review effort. Elite Landscaping reported 20–30 minutes with Bobyard for takeoffs that previously took four to six hours. The vendor-published account leaves the comparison's stopping rule and correction time unspecified [4–5].
+
+<!-- pagebreak -->
+
+### 5.2 Agreement with contractor quantities
+
+![Figure 2. Agreement with the contractor's takeoff at the illustrative 5% cutoff. Source [3, Table 1].](../published-case/figures/quantity-agreement.png)
+
+All 10 window counts and one of three door counts matched exactly. For one door type, Togal.AI returned 10 against six in the contractor's takeoff (+66.67%). Both the median signed and median absolute deviations for counts were 0%. Twelve of 15 area items fell below the reference. Their median signed deviation was −3.38% and median absolute deviation was 3.49% [3].
+
+A 2% cutoff flags 13 of the 29 items, compared with nine at 5% and four at 10%. Each cutoff describes agreement with the contractor's quantities on this project [3].
+
+**Table 1.** Line items within each absolute deviation cutoff [3].
+
+| Measurement type | Exact | Within 2% | Within 5% | Within 10% |
+| --- | --- | --- | --- | --- |
+| Count | 11/13 | 11/13 | 11/13 | 12/13 |
+| Area | 0/15 | 5/15 | 9/15 | 13/15 |
+| Length | 0/1 | 0/1 | 0/1 | 0/1 |
+
+Coastal reported 97% accuracy with its prior manual takeoff software and 98% with Togal, with the denominator and tolerance unspecified. Orascom proposed a 98% target for evaluating Bobyard and had yet to score the tool at the time of the interview. Neither percentage can be reproduced from the reported information [6, 11].
+
+### 5.3 Synthetic pilot
+
+One GPT-6.1 Terra invocation returned all 12 reference quantities exactly on the two synthetic plans. The saved run includes no timing, human review, or manual comparison. It verifies that the first-pass quantities from this run can be scored against the known drawing geometry [14].
+
+<!-- pagebreak -->
+
+## 6. Discussion
+
+### 6.1 Implications for estimating teams
+
+The fire station and classroom studies show that a time advantage can survive particular correction or checking steps. The Thurston Hall results show why the type of quantity matters for review. In the takeoff-specific interview, Orascom estimated that surveying used roughly 30% of pricing labor. It described about eight weeks of elapsed time in a favorable case for a fully designed 500–1,000 drawing project, and an initial check of about 10% of a third-party takeoff. The planned Bobyard pilot targeted 98% accuracy within 48 hours. Its scoring denominator, timing boundaries, and outcome remain unverified [6].
+
+Elite Landscaping and Smith & Enright described greater bidding capacity with Bobyard. Select Painting reported quicker estimating with Togal [5, 8–9]. Coastal reported close to $1 million in first-year savings and helped launch Togal. The vendor's 13,920 annual hours saved across takeoff, file handling, and collaboration imply roughly $72 per hour at that headline value. Software, implementation, and final-review costs are unspecified. Estimating net savings would require those costs and verified labor and rework time on comparable jobs [11–12].
+
+The lot-feasibility conversations suggest a way to make outputs easier to review. Trace a quantity back to its plan, schedule, or dimension chain so a reviewer can check where it came from. The proposed trial includes a window quantity and area that require checking both floor plans and a schedule [7, 13, 15].
+
+### 6.2 Limitations
+
+The timed comparisons cover selected tasks and operators. Thurston Hall contributes one project and one length measurement, with no item-level time through review. The vendor accounts offer little detail on equivalent jobs or stopping rules. This evidence leaves tool-to-tool rankings, full bid turnaround, and downstream construction costs uncertain.
+
+## 7. Conclusion and future work
+
+AI-assisted takeoff can save time after checks on some bounded tasks. Counts and areas had different patterns of agreement at Thurston Hall, including two door-count misses and a tendency toward lower area values. We expect the time benefit to vary with drawing complexity, the type of quantity, and the amount of checking. The next test is a matched comparison in which professional estimators complete the same tasks to the same quality standard. It should record setup, first pass, review, and sign-off separately for each workflow.
+
+**Data and code availability.** The repository contains the analysis scripts, extracted quantities and timing sources, pilot records, drawings and blank trial logs. [Study repository](https://github.com/vsokoloff/ai-for-all-construction)
+
+<!-- pagebreak -->
+
+## References
+
+1. Marulanda S., V. V., Lines, B., Kassa, R., Smithwick, J., & Sullivan, K. (2025). Togal.AI vs On-Screen Takeoff: A Comparative Analysis of Time Efficiency and Accuracy. *Simplar Journal of Applied Research and Practice*, 1(1). [Research paper with timing tables](https://simplarfoundation.org/wp-content/uploads/2025/12/Togal.AI-vs-On-Screen-Takeoff.pdf)
+2. Togal.AI. (n.d.). University of Kansas finds Togal.AI 76% faster than OST for takeoff. [Vendor case study](https://www.togal.ai/case-study/ku-study-togal-vs-ost)
+3. Sadeh, H., Geloso, D., & Todorov, D. (2026). Testing AI accuracy in quantity takeoff. *Proceedings of the Associated Schools of Construction 62nd Annual International Conference*. [Conference paper](https://storage.googleapis.com/cm-app-90d65.firebasestorage.app/ASC_2026_Papers/paper_157.pdf)
+4. Bobyard. (n.d.). AI takeoff software for construction trades. [Product page](https://www.bobyard.com/solutions/takeoffs)
+5. Bobyard. (n.d.). Elite Landscaping customer story. [Vendor-published account](https://www.bobyard.com/customer/how-elite-landscaping-boosted-win-rate-75-percent-with-bobyard/)
+6. Orascom Construction. (November 19). Interview on quantity takeoff and a planned Bobyard pilot. Unpublished project interview and transcript excerpts supplied by the team.
+7. Gallego Patiño, J. C. (n.d.). Interview on lot feasibility and early design. Unpublished project interview notes.
+8. Togal.AI. (n.d.). Select Painting accelerates takeoffs and wins more work with Togal.AI. [Vendor-published customer account](https://www.togal.ai/case-study/select-painting)
+9. Marden, S. (2026). How Smith & Enright transformed their bidding process with Bobyard. [Vendor-published customer interview](https://www.bobyard.com/blogs/how-smith-enright-transformed-their-bidding-process-with-bobyard)
+10. Zhao, Lin, and Na (2025). Integrating AI in construction estimation education: a comparative study of Togal AI and Bluebeam Revu 20. *European Journal of Education*. [Study and timing table](https://doi.org/10.1111/ejed.70287)
+11. Togal.AI. Coastal Construction saves $1M in first year using Togal. [Customer case and annualized figures](https://www.togal.ai/case-study/coastal-construction-case-study)
+12. Coastal Construction. Coastal Construction wins national innovation award for using A.I. on iconic real estate projects. [Contractor account and relationship to Togal](https://coastalconstruction.com/coastal-construction-wins-national-innovation-award-for-using-a-i-on-iconic-real-estate-projects/)
+13. Urbex and Constructora Bolívar. Team meeting notes on lot data, a proposed connector and planning workflows. Unpublished project notes. [Urbex public product description](https://www.urbex.com.co/)
+14. Vogel, F., Sokoloff Cortes, V., & Sawiris, S. (2026). Synthetic quantity takeoff pilot. [Procedure and saved outputs](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark#completed-pilot)
+15. Library of Congress. Historic American Buildings Survey drawings for Matsell Cottage, 182 Zane Street, 19 Winters Lane, and the Lockmaster's House at Lock and Dam No. 11. [Survey citations and paired trial protocol](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark/real-drawings#drawing-sources)
