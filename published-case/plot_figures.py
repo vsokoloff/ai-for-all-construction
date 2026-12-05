@@ -75,7 +75,7 @@ def agreement_plot(rows, groups):
     door = next(row for row in rows if row["category"] == "Door Schedule" and row["item"] == "Type G")
     figure.text(0.018, 0.107, f"Flagged example   Type G doors  ·  Contractor {door['contractor']}  ·  Togal.AI {door['togal']}",
                 weight="bold", fontsize=9)
-    figure.text(0.018, 0.033, "Bars show shares of each group. The single length item appears in the review chart.",
+    figure.text(0.018, 0.033, "Bars show shares of each group. The single length item differed by more than 10%.",
                 color=MUTED, fontsize=8)
     save(figure, "quantity-agreement")
 

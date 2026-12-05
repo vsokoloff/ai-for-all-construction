@@ -3,18 +3,17 @@
 University of Chicago · CMSC 13000, AI for All · Autumn 2026  
 Veronica Sokoloff Cortes, Felix Vogel, and Samih Sawiris
 
-**Research question:** How much time does AI-assisted takeoff save on 2D construction drawings once an estimator checks and corrects the quantities? How does agreement with a reference takeoff vary across counts, lengths, and areas?
-
-The project examines how Bobyard and Togal.AI count and measure quantities from construction drawings during preconstruction. It draws on published studies, vendor claims, a reanalysis of 29 published quantity pairs, and an interview with Orascom Construction.
+**Research question.** How closely do the gains advertised by Bobyard and Togal.AI match the time, accuracy and business outcomes reported by researchers and contractors, especially after an estimator checks and fixes the quantities?
 
 ## Project materials
 
-- [Run the real-drawing takeoff test](benchmark/real-drawings/README.md). The trial uses four Library of Congress survey packages, eight timed runs, and a common task and scoring rubric.
-- [Read the earlier working draft](final/report.pdf) or [open its source](final/report.md). It includes the team's original broader framing.
-- [Open the supplied final-report template](final/report-template.tex). The blank LaTeX template requires the course's ICLR style, math commands, and bibliography files.
-- [Review the research gaps](research-gaps.md) before drafting in the new template.
-- [Reproduce the local comparison](published-case/README.md). The Excel workbook, CSV, and plotting scripts compare 29 published Togal.AI quantities with the contractor’s values for Thurston Hall.
-- [Orascom follow-up draft](final/orascom-follow-up-draft.md). The draft asks for the pilot outcome, metric definitions, and permission to cite.
+- [Read the report](final/report.pdf) or [edit the source](final/report.md).
+- [Compare the speed claims and timing evidence](published-case/figures/claim-comparison.png). The [chart data](published-case/takeoff-time-evidence.csv) identify each source and what its clock covers.
+- [Read the cleaned interview notes](interviews/README.md) for Orascom, Juan Carlos Gallego Patiño, and Urbex with Constructora Bolívar.
+- [Reproduce the quantity comparison](published-case/README.md) using 29 published contractor and Togal quantities. [Sources and open questions](research-gaps.md)
+- [Course template](final/report-template.tex) and [draft follow-up for Orascom](final/orascom-follow-up-draft.md).
+
+The report draws on published evidence, contractor interviews and the team’s reanalysis. The [classroom trial materials](benchmark/real-drawings/README.md) document an earlier proposal. Its run sheets are outside the report’s performance evidence.
 
 ## Reproduce the analysis
 
@@ -25,6 +24,7 @@ python3 published-case/analyze.py
 python3 benchmark/score.py benchmark/pilot/observations.csv
 python3 -m pip install -r requirements.txt
 python3 published-case/plot_figures.py
+python3 published-case/plot_takeoff_time_evidence.py
 python3 final/build_report.py
 ~~~
 
@@ -54,11 +54,11 @@ The bundled [PDF from Downloads](mid-quarter-report-original.pdf) is four pages.
 
 | Source | What it found or claimed | Scope |
 | --- | --- | --- |
-| Victoria and Brian, Construction Research Congress 2026 | About 70% time savings with Togal.AI. Reported quantities were within 5% of the On-Screen Takeoff comparison. | One first-time operator on selected architectural plans. The study tracked manual adjustments. [ASCE paper](https://doi.org/10.1061/9780784486986.086) |
-| Togal.AI's account of the University of Kansas comparison | Up to 76% time savings on the fire station case and approximately 22% on the more complex reflected ceiling plan. | Vendor presentation of University of Kansas work. The headline and academic comparison draw on overlapping research and should be treated as related evidence. [Togal.AI case study](https://www.togal.ai/case-study/ku-study-togal-vs-ost) |
+| Marulanda and colleagues, Simplar Journal | About 70% time savings with Togal.AI. Most adjusted classifications were within 5% of the On-Screen Takeoff comparison. | One first-time operator on selected architectural plans. The study tracked manual adjustments. [Original research and timing tables](https://simplarfoundation.org/wp-content/uploads/2025/12/Togal.AI-vs-On-Screen-Takeoff.pdf) |
+| Togal.AI's account of the University of Kansas comparison | Up to 76% time savings across two fire station floor plans. In a mostly manual ceiling-plan control, the authors attributed the smaller difference to practice. | Vendor presentation of University of Kansas work. The headline and academic comparison draw on overlapping research and should be treated as related evidence. [Togal.AI case study](https://www.togal.ai/case-study/ku-study-togal-vs-ost) |
 | Sadeh, Geloso, and Todorov, 2026 | 12 of 15 area measurements fell below the contractor's values. 11 of 13 count items matched exactly, with two door-count misses. | A single commercial project with 29 line items. The one length observation was excluded from the statistical comparison by unit. [Conference paper](https://storage.googleapis.com/cm-app-90d65.firebasestorage.app/ASC_2026_Papers/paper_157.pdf) |
 | Bobyard product page and customer story | Bobyard claims a typical 50–90% reduction in takeoff time. Its Elite Landscaping story reports about 20–30 minutes versus four to six hours previously. | Vendor claim and vendor-published customer account. The team report does not provide a controlled Bobyard comparison. [Bobyard product page](https://www.bobyard.com/solutions/takeoffs) · [Customer story](https://www.bobyard.com/customer/how-elite-landscaping-boosted-win-rate-75-percent-with-bobyard/) |
-| Orascom practitioner interview | Orascom described **about eight weeks as a best-case elapsed time** on a fully designed project with 500–1,000 drawings. The planned Bobyard milestone was **98% accuracy within 48 hours**. | Internal testing had yet to start on November 19. Orascom planned to compare quantities and cost against an executed project at common unit rates. The interview leaves the scoring formula and timing boundaries open. [Orascom interview notes](interview-orascom.md) |
+| Orascom practitioner interview | Orascom described **about eight weeks as a best-case elapsed time** on a fully designed project with 500–1,000 drawings. The planned Bobyard milestone was **98% accuracy within 48 hours**. | Internal testing had yet to start on November 19. Orascom planned to compare quantities and cost against an executed project at common unit rates. The interview leaves the scoring formula and timing boundaries open. [Orascom interview notes](interviews/orascom-construction.md) |
 | Abdelsalam, Ashmawi, and Nguyen, 2026 | Mean automated runtime of 42.3 seconds in five warm-start runs, versus 2.5–3.5 hours in three manual trials. Quantity validation exposed conduit-length discrepancies. | A BIM and language-model prototype for one electrical system. Sections 3.3 and 5.1–5.2 give raw figures that do not reconcile with the paper's stated percentage time saving and cost variance. Use the raw timings with their scope. [Buildings paper](https://www.mdpi.com/2075-5309/16/3/485) |
 | Autodesk customer accounts | Windover reported more than 50% shorter quantity takeoff time with Forma Takeoff. IMC reported 40% shorter time with Assemble. | Customer stories published by Autodesk about distinct workflows. They offer context on digital takeoff and are separate from tests of Bobyard or Togal.AI. [Windover](https://construction.autodesk.com/resources/general-contractors-customer-stories/windover-construction-autodesk-takeoff) · [IMC](https://construction.autodesk.com/resources/customers/how-imc-construction-reduced-quantity-takeoff-time-by-40-percent/) |
 
@@ -68,9 +68,9 @@ Additional references cover BIM-based quantity takeoff, symbol detection in cons
 
 ## What the interviews add
 
-**Orascom Construction.** The interview gives the team direct evidence about how a contractor plans to evaluate Bobyard. The speaker estimated that surveying uses roughly 30% of pricing labor hours and described checking about 10% of a third-party takeoff, then another 10% if a large gap appears. Thurston Hall’s 5% cutoff describes the deviation on each line item. Orascom’s 10% describes the share of work initially checked. The two figures explain different parts of quality control. [Orascom interview notes](interview-orascom.md) · [Local comparison](published-case/README.md)
+**Orascom Construction.** The interview gives the team direct evidence about how a contractor plans to evaluate Bobyard. The speaker estimated that surveying uses roughly 30% of pricing labor hours and described checking about 10% of a third-party takeoff, then another 10% if a large gap appears. Thurston Hall’s 5% cutoff describes the deviation on each line item. Orascom’s 10% describes the share of work initially checked. The two figures explain different parts of quality control. [Orascom interview notes](interviews/orascom-construction.md) · [Local comparison](published-case/README.md)
 
-**Lot feasibility and early design.** Juan Carlos Gallego Patiño described a vendor that reportedly cut the time to assemble lot constraints from roughly 8–10 hours of manual work, or one to two days elapsed, to about 20 minutes. The vendor's identity remains unconfirmed. Turning those constraints into feasible building massing and unit-mix options, or *cabidas*, remained an open problem for his team. This is useful context for discussing the limits of automation in preconstruction. The timing describes lot-constraint research. [Lot feasibility interview notes](interview-lot-feasibility.md)
+**Lot feasibility and early design.** Juan Carlos Gallego Patiño described a vendor that reportedly cut the time to assemble lot constraints from roughly 8–10 hours of manual work, or one to two days elapsed, to about 20 minutes. The vendor's identity remains unconfirmed. Turning those constraints into feasible building massing and unit-mix options, or *cabidas*, remained an open problem for his team. This is useful context for discussing the limits of automation in preconstruction. The timing describes lot-constraint research. [Lot feasibility interview notes](interviews/juan-carlos-gallego.md)
 
 ## What is still unverified
 
