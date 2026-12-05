@@ -1,0 +1,22 @@
+# Research gaps for the team discussion
+
+## Research question
+
+How much time can AI-assisted takeoff save on 2D construction drawings once an estimator has checked and corrected the quantities? How does agreement with a reference takeoff vary across counts, lengths, and areas?
+
+The project studies preconstruction estimating. Data centers are the original motivation and a possible setting for future evaluation. A claim about construction cost or schedule would require project-level evidence.
+
+## Evidence on hand
+
+- **Published timing.** The University of Kansas team timed a first-time operator with Togal.AI and On-Screen Takeoff on selected architectural plans and recorded adjustments. The ~70% result is a comparison under those conditions. Togal's marketing summary draws on related work. The author list in the complete version should be verified against the ASCE proceedings before using the shorthand from the milestone draft. [ASCE proceedings entry](https://doi.org/10.1061/9780784486986.086) · [Study text hosted by Togal.AI](https://www.togal.ai/case-study/peer-reviewed-study-togal-ai-vs-on-screen-takeoff)
+- **Team reanalysis.** The Thurston Hall data contain 29 published contractor–Togal.AI pairs from one building. At an illustrative 5% difference cutoff, 11 of 13 counts and 9 of 15 areas agree with the contractor reference. The dataset has one length item. It contains quantity pairs and supports no estimate of the time needed to achieve them. [Local reanalysis](published-case/README.md) · [Original study](https://vprover.floc-conference.org/publications/paper/pkrRp)
+- **Practitioner evidence.** Orascom described its manual workflow, review practices, and a planned Bobyard pilot. The 98% within 48 hours figure is a proposed target. The result and the scoring and timing definitions are open. [Interview notes](interview-orascom.md)
+- **Classroom pilot.** One general-purpose vision-model invocation produced 12 matching quantities across two synthetic drawings. A manual run, separate timing phases and a reviewer-corrected result remain open. [Pilot records](benchmark/README.md#completed-pilot)
+
+## What to resolve before drafting
+
+1. **Firsthand evidence of time through review.** Run a manual digital baseline and an AI-assisted workflow on matched drawings. Keep the answer key hidden from the operator, use the same task definitions, and record setup, first pass and review/corrections separately. Save the initial and final quantities. A specialist takeoff tool would directly address the vendor comparison. If access is limited, describe a general-purpose model run under its own tool name and keep it as a classroom exercise.
+2. **Coverage and reference quality.** Define missed items alongside quantity deviation. Report errors by measurement type and drawing. Use an independently checked reference where available. The current synthetic plans provide exact references, while the Thurston Hall quantities measure agreement with the contractor's takeoff. A second plan set or trade would help show how far the pattern transfers.
+3. **Bobyard pilot outcome.** Ask Orascom for the observed result it can share, the denominator behind its accuracy measure, the start and end points of its clock, and whether estimator review was included. Ask what may be cited. Obtain any quantity or bid delta at common unit rates if the company can share it. [Existing follow-up draft](final/orascom-follow-up-draft.md)
+4. **Related work that tests real drawings.** Jamieson et al. provide a peer-reviewed symbol detection study, a useful explanation of the counting step. Two vendor-authored benchmarks provide examples of evaluation on drawings. Togal's benchmark evaluates geometry and symbols, with a human-assisted Togal reference. Handoff's preprint evaluates material coverage and quantity precision on real residential sets with a 25% tolerance and a separate composite. These metrics address different tasks from the 5% line-item cutoff or total estimator time. [Jamieson et al.](https://doi.org/10.1007/s10032-024-00492-9) · [Togal benchmark](https://cle.togal.ai/overview.html) · [Handoff preprint](https://arxiv.org/abs/2608.15032)
+5. **Course materials and contributions.** Get the ICLR style, math commands and bibliography files that accompany the supplied template. Ask Veronica, Felix, and Samih to confirm their individual contributions before completing that section. [Class instructions](course-project-instructions.md) · [Blank template](final/report-template.tex)

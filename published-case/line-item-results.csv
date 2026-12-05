@@ -1,0 +1,30 @@
+paper_row,category,item,unit,contractor,togal,difference_in_source_units,signed_error_pct,absolute_error_pct,flag_at_5_pct
+1,Exterior Finishes,Metal Siding A,SF,4056.8,3988.12,-68.68,-1.69,1.69,no
+2,Exterior Finishes,Metal Siding B,SF,438,431.28,-6.72,-1.53,1.53,no
+3,Exterior Finishes,Glass/Alum,SF,1943.3,1963.93,20.63,1.06,1.06,no
+4,Exterior Finishes,Stone,SF,519.5,589.1,69.6,13.40,13.40,yes
+5,Exterior Finishes,Brick,SF,3008.4,3095.82,87.42,2.91,2.91,no
+6,Window Schedule,Type A Window,EA,10,10,0,0.00,0.00,no
+7,Window Schedule,Type B Window,EA,5,5,0,0.00,0.00,no
+8,Window Schedule,Type C Window,EA,4,4,0,0.00,0.00,no
+9,Window Schedule,Type D Window,EA,6,6,0,0.00,0.00,no
+10,Window Schedule,Type E Window,EA,3,3,0,0.00,0.00,no
+11,Window Schedule,Type F Window,EA,2,2,0,0.00,0.00,no
+12,Window Schedule,Type G Window,EA,1,1,0,0.00,0.00,no
+13,Window Schedule,Type H Window,EA,4,4,0,0.00,0.00,no
+14,Window Schedule,Type I Window,EA,1,1,0,0.00,0.00,no
+15,Window Schedule,Type SF 0 Window,EA,10,10,0,0.00,0.00,no
+16,Floor Finishes,PCON,SF,8087.6,7976.95,-110.65,-1.37,1.37,no
+17,Floor Finishes,CPT 1&2,SF,5399,5172.76,-226.24,-4.19,4.19,no
+18,Floor Finishes,VCT 1,SF,752.2,725.97,-26.23,-3.49,3.49,no
+19,Floor Finishes,CONC. FLR.,SF,293.7,269.97,-23.73,-8.08,8.08,yes
+20,Floor Finishes,Walk Off Mat,SF,84.1,83.07,-1.03,-1.22,1.22,no
+21,Base Finish,RB 1,FT,12978,2699.32,-10278.68,-79.20,79.20,yes
+22,Door Schedule,FG,EA,12,12,0,0.00,0.00,no
+23,Door Schedule,Type F,EA,22,20,-2,-9.09,9.09,yes
+24,Door Schedule,Type G,EA,6,10,4,66.67,66.67,yes
+25,Ceiling Finish,ACT 1,SF,4764.9,4603.87,-161.03,-3.38,3.38,no
+26,Ceiling Finish,ACT 2,SF,7020.9,6635.38,-385.52,-5.49,5.49,yes
+27,Ceiling Finish,ACT 3,SF,931.8,826.51,-105.29,-11.30,11.30,yes
+28,Ceiling Finish,ACT 4,SF,621.1,561.5,-59.6,-9.60,9.60,yes
+29,Ceiling Finish,Painted Exposed,SF,1602.2,1517.15,-85.05,-5.31,5.31,yes

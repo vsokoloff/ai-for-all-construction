@@ -1,0 +1,30 @@
+paper_row,category,item,unit,contractor,togal
+1,Exterior Finishes,Metal Siding A,SF,4056.8,3988.12
+2,Exterior Finishes,Metal Siding B,SF,438,431.28
+3,Exterior Finishes,Glass/Alum,SF,1943.3,1963.93
+4,Exterior Finishes,Stone,SF,519.5,589.1
+5,Exterior Finishes,Brick,SF,3008.4,3095.82
+6,Window Schedule,Type A Window,EA,10,10
+7,Window Schedule,Type B Window,EA,5,5
+8,Window Schedule,Type C Window,EA,4,4
+9,Window Schedule,Type D Window,EA,6,6
+10,Window Schedule,Type E Window,EA,3,3
+11,Window Schedule,Type F Window,EA,2,2
+12,Window Schedule,Type G Window,EA,1,1
+13,Window Schedule,Type H Window,EA,4,4
+14,Window Schedule,Type I Window,EA,1,1
+15,Window Schedule,Type SF 0 Window,EA,10,10
+16,Floor Finishes,PCON,SF,8087.6,7976.95
+17,Floor Finishes,CPT 1&2,SF,5399,5172.76
+18,Floor Finishes,VCT 1,SF,752.2,725.97
+19,Floor Finishes,CONC. FLR.,SF,293.7,269.97
+20,Floor Finishes,Walk Off Mat,SF,84.1,83.07
+21,Base Finish,RB 1,FT,12978,2699.32
+22,Door Schedule,FG,EA,12,12
+23,Door Schedule,Type F,EA,22,20
+24,Door Schedule,Type G,EA,6,10
+25,Ceiling Finish,ACT 1,SF,4764.9,4603.87
+26,Ceiling Finish,ACT 2,SF,7020.9,6635.38
+27,Ceiling Finish,ACT 3,SF,931.8,826.51
+28,Ceiling Finish,ACT 4,SF,621.1,561.5
+29,Ceiling Finish,Painted Exposed,SF,1602.2,1517.15

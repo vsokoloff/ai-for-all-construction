@@ -1,0 +1,3 @@
+*.pdf binary
+*.csv whitespace=blank-at-eof,blank-at-eol,space-before-tab,cr-at-eol
+*.md whitespace=-blank-at-eol

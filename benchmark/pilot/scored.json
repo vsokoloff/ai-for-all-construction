@@ -1,0 +1,218 @@
+{
+  "runs": {
+    "S1": {
+      "difficulty": "simple",
+      "method": "manual",
+      "tool": null,
+      "notes": null,
+      "setup_seconds": null,
+      "first_pass_seconds": null,
+      "review_seconds": null,
+      "total_seconds": null,
+      "first": null,
+      "final": null
+    },
+    "S2": {
+      "difficulty": "simple",
+      "method": "assisted",
+      "tool": null,
+      "notes": null,
+      "setup_seconds": null,
+      "first_pass_seconds": null,
+      "review_seconds": null,
+      "total_seconds": null,
+      "first": {
+        "pass": 6,
+        "error": 0,
+        "missing": 0
+      },
+      "final": null
+    },
+    "C1": {
+      "difficulty": "complex",
+      "method": "assisted",
+      "tool": null,
+      "notes": null,
+      "setup_seconds": null,
+      "first_pass_seconds": null,
+      "review_seconds": null,
+      "total_seconds": null,
+      "first": {
+        "pass": 6,
+        "error": 0,
+        "missing": 0
+      },
+      "final": null
+    },
+    "C2": {
+      "difficulty": "complex",
+      "method": "manual",
+      "tool": null,
+      "notes": null,
+      "setup_seconds": null,
+      "first_pass_seconds": null,
+      "review_seconds": null,
+      "total_seconds": null,
+      "first": null,
+      "final": null
+    }
+  },
+  "pairs": {
+    "simple": {
+      "manual": "S1",
+      "assisted": "S2",
+      "time_savings_percent": null
+    },
+    "complex": {
+      "manual": "C2",
+      "assisted": "C1",
+      "time_savings_percent": null
+    }
+  },
+  "details": [
+    {
+      "stage": "first",
+      "sheet": "S2",
+      "task": "D",
+      "type": "count",
+      "unit": "ea",
+      "reference": 5.0,
+      "observed": 5.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "S2",
+      "task": "W",
+      "type": "count",
+      "unit": "ea",
+      "reference": 5.0,
+      "observed": 5.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "S2",
+      "task": "L1",
+      "type": "length",
+      "unit": "m",
+      "reference": 6.5,
+      "observed": 6.5,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "S2",
+      "task": "L2",
+      "type": "length",
+      "unit": "m",
+      "reference": 8.5,
+      "observed": 8.5,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "S2",
+      "task": "A1",
+      "type": "area",
+      "unit": "m2",
+      "reference": 18.0,
+      "observed": 18.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "S2",
+      "task": "A2",
+      "type": "area",
+      "unit": "m2",
+      "reference": 19.25,
+      "observed": 19.25,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "C1",
+      "task": "D",
+      "type": "count",
+      "unit": "ea",
+      "reference": 7.0,
+      "observed": 7.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "C1",
+      "task": "W",
+      "type": "count",
+      "unit": "ea",
+      "reference": 5.0,
+      "observed": 5.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "C1",
+      "task": "L1",
+      "type": "length",
+      "unit": "m",
+      "reference": 10.0,
+      "observed": 10.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "C1",
+      "task": "L2",
+      "type": "length",
+      "unit": "m",
+      "reference": 12.0,
+      "observed": 12.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "C1",
+      "task": "A1",
+      "type": "area",
+      "unit": "m2",
+      "reference": 26.0,
+      "observed": 26.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "stage": "first",
+      "sheet": "C1",
+      "task": "A2",
+      "type": "area",
+      "unit": "m2",
+      "reference": 21.0,
+      "observed": 21.0,
+      "signed_error_percent": 0.0,
+      "passed": true,
+      "status": "pass"
+    }
+  ]
+}

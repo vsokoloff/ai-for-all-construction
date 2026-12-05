@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measure a takeoff sheet</title>
+<style>
+  body { max-width: 1080px; margin: 2rem auto; padding: 0 1rem; background: #f0f4f5; color: #182830; font: 1rem system-ui,sans-serif }
+  h1 { font-size: 1.75rem }
+  label, button { font: inherit; margin: 0 .4rem .4rem 0 }
+  select, button { color: #182830; padding: .45rem .65rem; border: 1px solid #637a84; border-radius: .3rem; background: white }
+  canvas { display: block; width: 100%; height: auto; background: white; border: 1px solid #637a84; cursor: crosshair; touch-action: manipulation }
+  #result { display: block; font-size: 1.2rem; font-weight: bold; min-height: 2rem }
+</style>
+<main>
+  <h1>Measure a takeoff sheet</h1>
+  <p>Calibrate by clicking the two ends of the 5 m scale bar. For a length, click the path endpoints and any bends. For an area, click each vertex around the outline once. Count door and window symbols by eye.</p>
+  <div>
+    <label>Drawing <select id="sheet"><option>P</option><option>S1</option><option>S2</option><option>C1</option><option>C2</option></select></label>
+    <label>Mode <select id="mode"><option value="scale">Calibrate</option><option value="length">Length</option><option value="area">Area</option></select></label>
+    <button id="undo" type="button">Undo point</button>
+    <button id="clear" type="button">Clear points</button>
+  </div>
+  <output id="result" aria-live="polite"></output>
+  <canvas id="drawing" width="1584" height="1224" role="img" aria-label="Scaled drawing with point-and-click measurement"></canvas>
+  <p>Use the <a href="sheets/P.pdf">practice sheet PDF</a> if you prefer another measuring tool.</p>
+</main>
+<script>
+  const canvas = document.getElementById("drawing");
+  const ctx = canvas.getContext("2d");
+  const sheet = document.getElementById("sheet");
+  const mode = document.getElementById("mode");
+  const result = document.getElementById("result");
+  let points = [];
+  let pixelsPerMetre = null;
+  let image = null;
+  let loading = null;
+
+  const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+  function polygonArea(vertices) {
+    return Math.abs(vertices.reduce((sum, point, index) => {
+      const next = vertices[(index + 1) % vertices.length];
+      return sum + point.x * next.y - point.y * next.x;
+    }, 0)) / 2;
+  }
+
+  function render() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    if (image) ctx.drawImage(image, 0, 0);
+    ctx.strokeStyle = "#bc2351";
+    ctx.fillStyle = "#bc2351";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    points.forEach((point, index) => index ? ctx.lineTo(point.x, point.y) : ctx.moveTo(point.x, point.y));
+    if (mode.value === "area" && points.length >= 3) ctx.closePath();
+    ctx.stroke();
+    for (const point of points) {
+      ctx.beginPath();
+      ctx.arc(point.x, point.y, 5, 0, 2 * Math.PI);
+      ctx.fill();
+    }
+    if (mode.value === "scale") {
+      pixelsPerMetre = points.length === 2 ? distance(...points) / 5 : null;
+      result.textContent = pixelsPerMetre ? "Scale calibrated. Select Length or Area." : "Click both ends of the 5 m scale bar.";
+    } else if (!pixelsPerMetre) {
+      result.textContent = "Calibrate the sheet first.";
+    } else if (mode.value === "length" && points.length > 1) {
+      const length = points.slice(1).reduce((sum, point, index) => sum + distance(points[index], point), 0);
+      result.textContent = (length / pixelsPerMetre).toFixed(2) + " m";
+    } else if (mode.value === "area" && points.length > 2) {
+      result.textContent = (polygonArea(points) / pixelsPerMetre ** 2).toFixed(2) + " m²";
+    } else {
+      result.textContent = mode.value === "length" ? "Click two or more points." : "Click three or more vertices.";
+    }
+  }
+
+  function loadSheet() {
+    const next = new Image();
+    loading = next;
+    image = null;
+    pixelsPerMetre = null;
+    points = [];
+    mode.value = "scale";
+    render();
+    next.onload = () => {
+      if (loading !== next) return;
+      image = next;
+      canvas.width = image.naturalWidth;
+      canvas.height = image.naturalHeight;
+      render();
+    };
+    next.onerror = () => {
+      if (loading === next) result.textContent = "The drawing image could not be opened. Keep the images folder beside this file.";
+    };
+    next.src = "images/" + sheet.value + ".png";
+  }
+
+  canvas.addEventListener("click", event => {
+    if (!image || (mode.value !== "scale" && !pixelsPerMetre)) return;
+    const bounds = canvas.getBoundingClientRect();
+    if (mode.value === "scale" && points.length === 2) points = [];
+    points.push({
+      x: (event.clientX - bounds.left - canvas.clientLeft) * canvas.width / canvas.clientWidth,
+      y: (event.clientY - bounds.top - canvas.clientTop) * canvas.height / canvas.clientHeight,
+    });
+    render();
+  });
+  mode.addEventListener("change", () => { points = []; render(); });
+  document.getElementById("undo").addEventListener("click", () => { points.pop(); render(); });
+  document.getElementById("clear").addEventListener("click", () => { points = []; render(); });
+  sheet.addEventListener("change", loadSheet);
+  loadSheet();
+</script>
