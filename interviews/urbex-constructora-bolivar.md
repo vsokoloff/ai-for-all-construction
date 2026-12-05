@@ -1,6 +1,6 @@
 # Urbex and Constructora Bolívar on lot feasibility
 
-**Source** — Project team meeting notes with Urbex and Constructora Bolívar. Urbex is the platform name. Its public terms identify Matina Consulting S.A.S. as the operator. [Urbex platform](https://www.urbex.com.co/) · [Urbex terms](https://www.urbex.com.co/terminos-y-condiciones.html) · [Constructora Bolívar](https://www.constructorabolivar.com/)
+**Source** — Granola notes from the December 3, 2026 meeting with Urbex and Constructora Bolívar. Urbex is the platform name. Its public terms identify Matina Consulting S.A.S. as the operator. [Urbex platform](https://www.urbex.com.co/) · [Urbex terms](https://www.urbex.com.co/terminos-y-condiciones.html) · [Constructora Bolívar](https://www.constructorabolivar.com/)
 
 Constructora Bolívar wanted to integrate Urbex’s *cabida* module with its own tools. The module addresses what can fit on a lot given zoning and physical restrictions. Urbex described resolving a location to one or more lot identifiers, then calculating buildable area, floors, and setbacks and returning those results with structured zoning parameters and restrictions. The product page also describes lot selection, feasibility, and massing capabilities. [Urbex product description](https://www.urbex.com.co/)
 
