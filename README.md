@@ -11,7 +11,7 @@ Veronica Sokoloff Cortes, Felix Vogel, and Samih Sawiris
 - [Compare the speed claims and timing evidence](published-case/figures/claim-comparison.png). The [chart data](published-case/takeoff-time-evidence.csv) identify each source and what its clock covers.
 - [Read the cleaned interview notes](interviews/README.md) for Orascom, Juan Carlos Gallego Patiño, and Urbex with Constructora Bolívar.
 - [Reproduce the quantity comparison](published-case/README.md) using 29 published contractor and Togal quantities. [Sources and open questions](research-gaps.md)
-- [Course template](final/report-template.tex) and [draft follow-up for Orascom](final/orascom-follow-up-draft.md).
+- [Course report template](final/report-template.tex).
 
 The report draws on published evidence, contractor interviews and the team’s reanalysis. The [classroom trial materials](benchmark/real-drawings/README.md) document an earlier proposal. Its run sheets are outside the report’s performance evidence.
 
