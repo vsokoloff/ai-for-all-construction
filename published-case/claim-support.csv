@@ -1,6 +1,7 @@
 claim,number,status,open_question,source_keys
 Togal · fire station,155 → 37 min,Measured,Time through bid approval,"marulanda,togalKansas"
 Togal · hotel quantities,3/5 → 5/5 within 5%,Measured,Accuracy on a different building,marulanda
+Togal · Thurston Hall areas,12/15 below the reference,Measured,Whether the pattern repeats,sadeh
 Bobyard · Elite takeoff,4–6 hr → 20–30 min,Reported,Time through final corrections,"bobyardTakeoffs,elite"
 Togal · Coastal savings,≈$1M in year one,Reported,Net savings after all costs,"coastal,togalCoastal"
 Bobyard · Orascom pilot,98% within 48 hr,Target,Pilot result and scoring rule,orascom
