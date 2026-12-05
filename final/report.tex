@@ -21,14 +21,14 @@ University of Chicago}
 
 \begin{abstract}
 How closely do claims about AI in preconstruction match what researchers measure and contractors
-experience? We examine two decisions: how much material to include in a bid, and what can be built
-on a parcel. On two fire station plans, one operator took 37 minutes with Togal.AI including
-adjustments, compared with 155 minutes using On-Screen Takeoff. Bobyard customers also describe faster
-takeoffs, although their accounts leave review time unclear. In the design case, Urbex describes
-software that combines parcel rules and building calculations. Our interviews document why a
-developer wants access to those inputs and what remains to be verified before using generated
-options. The evidence supports time savings on selected estimating tasks. It leaves open the time
-required to produce a verified design and the net financial return in either workflow.
+experience? At Thurston Hall, Togal.AI reported lower quantities than the contractor on 12 of 15 area
+items. An exploratory exact sign test gave $p=0.035$ two-sided under independent, equally likely
+error directions. The only length item, base finish, was 79\% below the reference. These results
+suggest a risk of underpricing affected bid lines if the quantities go uncorrected. On two fire
+station plans, Togal took 37 minutes including adjustments, compared with 155 minutes in On-Screen
+Takeoff. Bobyard customer accounts leave review time unclear. In the design case, Urbex and
+Constructora Bolívar describe demand for traceable parcel data and calculations. The time required
+to produce a verified design remains open.
 \end{abstract}
 
 \section{Research question and cases}
@@ -52,13 +52,19 @@ the first automated result, time through the operator's corrections, and time th
 approval. When a source left a step unspecified, we treated its duration as unknown. We counted the
 Togal marketing summary and its underlying experiment once \citep{marulanda,togalKansas}.
 
-Our firsthand evidence comes from practitioner interviews \citep{orascom,gallego,urbex}. Our numerical
-analysis uses 29 quantity pairs published by \citet{sadeh}. All takeoff timings
-come from the cited sources. Our team lacks professional estimating experience. Timing ourselves would
-mix the time needed to learn the work with the effect of the software. We assess how well those
-measurements support each claim within its original scope. For Urbex we compared the public product
-description with our vendor--developer discussion and a separate design-practitioner interview. We
-recorded which capabilities were in use, which were proposed, and which outcomes had been measured.
+We drew on three practitioner conversations. On November 19, 2026, we asked Orascom Construction
+about manual takeoff time, estimator checks, and the planned Bobyard pilot's acceptance criteria.
+Granola notes and transcript excerpts identify the contractor, with the headcount and individual
+job titles unverified \citep{orascom}.
+
+On November 23, 2026, Veronica Sokoloff Cortes discussed rendering and parcel-constraint lookup with
+design practitioner
+Juan Carlos Gallego Patiño and Guillermo Umaña Ramírez from Constructora Bolívar's advanced
+analytics team. The December 3, 2026 demonstration included Urbex co-founder Alejandro, technical
+team member Nicolás, and Umaña Ramírez from Constructora Bolívar. Veronica
+asked how the assistant used parcel context and what the connector would return. The two design
+accounts come from Granola meeting notes \citep{gallego,urbex}. Our reanalysis uses 29 published
+quantity pairs \citep{sadeh}. All takeoff timings come from the cited studies and accounts.
 
 \clearpage
 
@@ -95,12 +101,15 @@ that threshold. The account does not pair its before and after times job by job.
 
 \clearpage
 
-\subsection{How closely do the quantities agree?}
+\subsection{Area quantities tended to come in low}
 
 \citet[Table 1]{sadeh} published 29 contractor--Togal.AI quantity pairs from the
 same Thurston Hall architectural drawings. We calculated each signed difference as
-$100\,(Q_{\mathrm{Togal}}-Q_{\mathrm{contractor}})/Q_{\mathrm{contractor}}$. We then counted rows
-within illustrative absolute difference cutoffs of 2\%, 5\%, and 10\%.
+$100\,(Q_{\mathrm{Togal}}-Q_{\mathrm{contractor}})/Q_{\mathrm{contractor}}$. Togal came in below the
+contractor on 12 of 15 area items, including all five floor finishes and all five ceiling finishes.
+The median signed area difference was $-3.38\%$. An exploratory exact sign test gives $p=0.0176$
+one-sided and $p=0.0352$ two-sided under independent, equally likely error directions. The pattern is
+suggestive because items from one building can share sources of error.
 
 \begin{figure}[!ht]
 \centering
@@ -109,13 +118,12 @@ within illustrative absolute difference cutoffs of 2\%, 5\%, and 10\%.
 \label{fig:quantity-agreement}
 \end{figure}
 
-All 10 window counts matched exactly, but only one of three door counts did. For Type G
-doors, Togal returned 10 against a reference of six. Twelve of 15 area quantities were lower
-than the reference. Of the six area items outside 5\%, four were ceiling finishes, one a floor finish
-and one an exterior finish. Each category contained five items. The median signed difference across all 15 areas was $-3.38\%$. The largest discrepancy
-was the only length item: 2,699 versus 12,978 feet of base finish, about 10,279 feet short.
-An overall score of 20 of 29 within 5\% obscures that difference. The contractor reference can
-also contain error; the paper gives no correction times or unit prices \citep[Table 1]{sadeh}.
+Base finish, the sole length item, was about 10,279 feet short (79.2\%). All ten window counts
+matched, and one of three door counts matched. The 20 of 29 items within 5\% leave the direction
+and severity of individual discrepancies unstated. At fixed positive unit prices, uncorrected
+shortfalls lower the affected bid lines and can leave too little budget if the contractor wins the job.
+The contractor reference can contain error, and the source gives no unit prices or bid outcomes
+\citep[Table 1]{sadeh}.
 
 \paragraph{What did review buy?} The hotel case provides both first-pass and adjusted values.
 Against the final On-Screen Takeoff reference, three of five classifications were within 5\%
@@ -234,7 +242,7 @@ limit even when a result was measured. Sources are cited in the two case studies
 
 \section{Conclusion}
 
-Figure~\ref{fig:claim-support} summarizes both cases. Togal saved time on selected quantities after a user corrected them. Bobyard customers report a practical benefit in bids they now have time to pursue,
+Figure~\ref{fig:claim-support} summarizes both cases. Togal saved time on selected quantities after corrections. The direction of area deviations at Thurston Hall suggests a risk of underpricing affected bid lines. Bobyard customers report a practical benefit in bids they now have time to pursue,
 but the reviewed accounts leave checking time and accuracy uncertain. For Urbex, the vendor and
 developer describe a common need for parcel data, calculations and explanations that designers can
 trace. The available evidence leaves the time to a planner-accepted design open.
