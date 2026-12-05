@@ -2,6 +2,8 @@
 
 This optional demo was built while exploring possible classroom exercises. The class report and presentation use published takeoff research, vendor materials, and practitioner interviews. This demo had one generic vision-model pilot on synthetic drawings.
 
+The [proposed paired trial](paired-trial.md) uses the same drawing for both methods and collects time through review. The original synthetic exercise below provides practice and pilot records.
+
 Use the four scored floor plans to compare one manual workflow and one AI-assisted workflow at each of two difficulty levels. The sheet generator derives the reference counts, lengths, and areas from the exact geometry. The PDF scale bar represents 5 metres. The drawings are synthetic classroom fixtures.
 
 ## Run the four trials
