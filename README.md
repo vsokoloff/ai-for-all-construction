@@ -1,13 +1,13 @@
-# AI-assisted quantity takeoff in construction
+# AI in preconstruction: quantity takeoff and early design
 
 University of Chicago · CMSC 13000, AI for All · Autumn 2026  
 Veronica Sokoloff Cortes, Felix Vogel, and Samih Sawiris
 
-**Research question.** How closely do the gains advertised by Bobyard and Togal.AI match the time, accuracy and business outcomes reported by researchers and contractors, especially after an estimator checks and fixes the quantities?
+**Research question.** How closely do vendors’ claims about AI in preconstruction match researchers’ findings and contractors’ experience? The report examines two cases. The takeoff case compares Bobyard and Togal.AI claims with studies and contractor accounts. The design case examines Urbex, parcel data access, and Constructora Bolívar’s proposed workflow.
 
 ## Project materials
 
-- [Read the report](final/report.pdf) or [edit the source](final/report.md).
+- [Read the report](final/report.pdf) or [edit the LaTeX source](final/report.tex) and [bibliography](final/references.bib). [Download the complete Overleaf project](final/preconstruction-overleaf.zip).
 - [Compare the speed claims and timing evidence](published-case/figures/claim-comparison.png). The [chart data](published-case/takeoff-time-evidence.csv) identify each source and what its clock covers.
 - [Read the cleaned interview notes](interviews/README.md) for Orascom, Juan Carlos Gallego Patiño, and Urbex with Constructora Bolívar.
 - [Reproduce the quantity comparison](published-case/README.md) using 29 published contractor and Togal quantities. [Sources and open questions](research-gaps.md)
@@ -17,7 +17,7 @@ The report draws on published evidence, contractor interviews and the team’s r
 
 ## Reproduce the analysis
 
-Run these commands from the repository root. The analysis and benchmark scorer use Python's standard library. Install the packages in [requirements.txt](requirements.txt) to regenerate the figures, synthetic sheets, and existing report PDF.
+Run these commands from the repository root. The analysis and benchmark scorer use Python's standard library. Install the packages in [requirements.txt](requirements.txt) to regenerate the figures and synthetic sheets. Building the report PDF requires a LaTeX distribution with pdfLaTeX, BibTeX, and latexmk. The [official ICLR 2027 style](https://iclr.cc/Conferences/2027/AuthorGuidelines) is included for the course template.
 
 ~~~sh
 python3 published-case/analyze.py

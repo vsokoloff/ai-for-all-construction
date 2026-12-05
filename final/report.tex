@@ -1,0 +1,241 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{iclr2027_conference,times}
+\input{math_commands.tex}
+\usepackage{graphicx,booktabs,tabularx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={AI in Preconstruction: Vendor Claims and Contractor Experience},
+            pdfauthor={Felix Vogel, Veronica Sokoloff Cortes, Samih Sawiris}}
+\graphicspath{{figures/}{../published-case/figures/}}
+\iclrfinalcopy
+
+\title{AI in Preconstruction: Vendor Claims and Contractor Experience}
+\author{Felix Vogel \qquad Veronica Sokoloff Cortes \qquad Samih Sawiris\\
+University of Chicago}
+
+\begin{document}
+\maketitle
+\lhead{CMSC 13000, AI for All \hfill Autumn 2026}
+\raggedbottom
+
+
+\begin{abstract}
+How closely do claims about AI in preconstruction match what researchers measure and contractors
+experience? We examine two decisions: how much material to include in a bid, and what can be built
+on a parcel. On two fire station plans, one operator took 37 minutes with Togal.AI including
+adjustments, compared with 155 minutes using On-Screen Takeoff. Bobyard customers also describe faster
+takeoffs, although their accounts leave review time unclear. In the design case, Urbex describes
+software that combines parcel rules and building calculations. Our interviews document why a
+developer wants access to those inputs and what remains to be verified before using generated
+options. The evidence supports time savings on selected estimating tasks. It leaves open the time
+required to produce a verified design and the net financial return in either workflow.
+\end{abstract}
+
+\section{Research question and cases}
+
+\textbf{How closely do vendors' claims about AI in preconstruction match researchers' findings and
+contractors' experience?} We examine what each source counts as completed work and what a person
+still has to check before using the result.
+
+In the first case, estimators use drawings to count fixtures, measure runs of duct or conduit, and
+calculate finish areas. These quantities feed a bid once the estimator applies prices, labor
+assumptions and allowances. In the second case, a developer deciding whether to pursue a parcel
+needs to know how much building it can accommodate. A designer must reconcile lot boundaries,
+planning rules, access and parking before treating a proposed layout as feasible. In both cases
+AI can produce an answer quickly. The decision the answer supports determines what review it needs.
+
+\section{Evidence and method}
+
+We reviewed each vendor's claims alongside the study or customer account behind them. For each
+comparison we recorded the task, the baseline and where the clock stopped. We distinguished time to
+the first automated result, time through the operator's corrections, and time through final bid
+approval. When a source left a step unspecified, we treated its duration as unknown. We counted the
+Togal marketing summary and its underlying experiment once \citep{marulanda,togalKansas}.
+
+Our firsthand evidence comes from practitioner interviews \citep{orascom,gallego,urbex}. Our numerical
+analysis uses 29 quantity pairs published by \citet{sadeh}. All takeoff timings
+come from the cited sources. Our team lacks professional estimating experience. Timing ourselves would
+mix the time needed to learn the work with the effect of the software. We assess how well those
+measurements support each claim within its original scope. For Urbex we compared the public product
+description with our vendor--developer discussion and a separate design-practitioner interview. We
+recorded which capabilities were in use, which were proposed, and which outcomes had been measured.
+
+\clearpage
+
+\section{Case 1. AI-assisted quantity takeoff}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{claim-comparison.pdf}
+\caption{Time reductions for different takeoff tasks. The Togal headline and fire station result describe the same experiment. Sources \citep{marulanda,togalKansas,bobyardTakeoffs,elite,zhao}.}
+\label{fig:claim-comparison}
+\end{figure}
+
+\textbf{Togal.AI.} The vendor's 76\% headline holds for the two fire station plans in Marulanda and
+colleagues' study. The same operator took 37 minutes with Togal, including adjustments, versus 155
+minutes with On-Screen Takeoff. On the second sheet alone, initial processing took 23 seconds. The
+software missed a roof projection and counted some windows as doors. The corrected takeoff took 22
+minutes. For the hotel plans the authors timed adjustments in both tools. On a ceiling plan, most work
+was manual in both programs, and the authors attributed the smaller time difference to practice
+\citep{marulanda,togalKansas}.
+
+A separate classroom study compared flooring takeoffs. Groups using Togal averaged 38.78 minutes
+versus 79.70 with Bluebeam. Both totals included a simulated change order and a check-and-sum step
+that averaged 4.15 versus 8.90 minutes. The accuracy difference was inconclusive. The result shows
+that the saving survived this particular check. Professional sign-off on a bid is a broader task
+\citep[Table 1]{zhao}.
+
+\textbf{Bobyard.} The company says its usual saving of 50--90\% varies with trade, drawing quality and
+review effort. Elite Landscaping's supervisor reported 20--30 minutes with Bobyard for takeoffs that
+used to take four to six hours. The vendor-published story gives no common stopping rule or time log
+for fixing errors \citep{bobyardTakeoffs,elite}.
+
+\clearpage
+
+\subsection{How closely do the quantities agree?}
+
+\citet[Table 1]{sadeh} published 29 contractor--Togal.AI quantity pairs from the
+same Thurston Hall architectural drawings. We calculated each signed difference as
+$100\,(Q_{\mathrm{Togal}}-Q_{\mathrm{contractor}})/Q_{\mathrm{contractor}}$. We then counted rows
+within illustrative absolute difference cutoffs of 2\%, 5\%, and 10\%.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{quantity-agreement.pdf}
+\caption{Agreement with the contractor's takeoff at the 5\% cutoff. Source \citep[Table 1]{sadeh}.}
+\label{fig:quantity-agreement}
+\end{figure}
+
+All 10 window counts and one of three door counts matched exactly. For one door type, Togal.AI
+returned 10 against six in the contractor's takeoff (+66.67\%). The median signed and absolute
+differences for counts were both 0\%. Twelve of 15 area items came in below the reference. Their
+median signed difference was $-3.38\%$ and the median absolute difference was 3.49\%.
+
+At the illustrative 5\% cutoff, 11 of 13 counts and 9 of 15 areas agreed with the contractor. The
+single length also fell outside the cutoff. Tightening the cutoff to 2\% flags 13 of the 29 items,
+compared with nine at 5\% and four at 10\%. These are disagreements with the reference takeoff. The
+contractor's quantities may also contain error.
+
+Sadeh and colleagues describe checking and correcting markups before export, but provide no timing or
+item-by-item history of those corrections. Their results indicate where an estimator may need to look
+more closely. They cannot tell us how long it took to reach agreement. We found no comparable
+published line-item test for Bobyard in the sources reviewed. Customers' confidence in the tool helps
+explain adoption, but leaves its error rate open \citep{sadeh,bobyardTakeoffs,elite,smithEnright}.
+
+\begin{table}[!ht]
+\centering
+\small
+\caption{Accuracy measures reported by contractors.}
+\label{tab:accuracy}
+\begin{tabularx}{\linewidth}{@{}p{0.25\linewidth}X@{}}
+\toprule
+Source & What ``accurate'' meant in that source \\
+\midrule
+\textbf{Coastal using Togal \citep{togalCoastal}} & Coastal's internal comparison reported 97\% with its previous manual software and 98\% with Togal. The account gives no line-item denominator or tolerance, so we cannot reproduce either score. \\
+\textbf{Orascom evaluating Bobyard \citep{orascom}} & Orascom proposed 98\% as the threshold for accepting a pilot. The team had yet to score the tool at the time of our interview. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\clearpage
+
+\subsection{What contractors experienced}
+
+\paragraph{Orascom Construction and Bobyard.}
+
+In our November 19 interview, Orascom described takeoff as a bottleneck. A complete manual survey of a
+fully designed project with 500--1,000 drawings could take about eight weeks even in a favorable case.
+The speaker estimated that surveying used about 30\% of pricing labor. The first figure measures
+elapsed time and the second is a share of labor. The team saw faster takeoffs as a way to consider
+bids it would otherwise decline \citep{orascom}.
+
+Orascom had shared Egyptian-format drawings with Bobyard and held workshops. Internal testing had yet
+to begin. The proposed pilot would reuse an executed project with known quantities and common unit
+rates. The target was 98\% accuracy within 48 hours. The scoring formula and whether the clock covered
+corrections remained open. Orascom described checking about 10\% of a third-party takeoff and
+expanding the sample when it found a large discrepancy. It expected estimators to challenge early
+Bobyard outputs and trust to develop over several months. The interview supplies an acceptance target
+and a reason for it. It supplies no realized time or money saving \citep{orascom}.
+
+\paragraph{Contractors already using the products.}
+
+Elite Landscaping described greater confidence in its estimates and a rise from roughly two or three
+bids per week to four to six. Smith \& Enright said it could accept estimating work it used to turn
+away. Select Painting's commercial operations lead reported faster estimating with Togal. Its case
+also describes foremen using 3D views to see which walls to paint. These vendor-published accounts
+describe capacity and communication in the contractors' own workflows. None specifies how many
+comparable jobs were timed through final review \citep{elite,selectPainting,smithEnright}.
+
+
+
+\subsection{From hours to dollars}
+
+Coastal Construction reports close to \$1 million in first-year savings with Togal. Togal's case study
+reports 14.5 hours saved per plan set and 13,920 hours per year across takeoff, file handling and
+collaboration. Dividing \$1 million by 13,920 hours gives an implied value of about \$72 per hour.
+This is our reconstruction of the headline. Neither source publishes payroll records, license and
+implementation costs, or time spent on final checks. Coastal also says it helped launch Togal. The two
+publications describe one company's estimate of the value of released staff time
+\citep{togalCoastal,coastal}.
+
+For Bobyard, Elite's bid volume and win rate describe changes in its business. They do not isolate
+profit attributable to the tool. Orascom's suggestion that a successful pilot might reduce
+discrepancies from 3--5\% of material cost to 1--2\% was conditional. A discrepancy can run in either
+direction, and its reduction does not automatically produce a cash saving \citep{elite,orascom}. A
+comparable net figure would require verified estimator hours saved on equivalent work, the cost of
+those hours, software and implementation costs, and any downstream rework.
+
+\clearpage
+
+\section{Case 2. Urbex, parcel data and early design}
+
+\subsection{What Urbex offers and what the developer wants}
+
+Urbex advertises a platform that aggregates real estate data in Colombia, checks planning rules,
+calculates how much building can fit on a lot (a \emph{cabida}), and lets users ask questions about
+the result \citep{urbexPlatform}. In our meeting, Constructora Bolívar described wanting these
+calculations inside its own design tools. Urbex explained that its system resolves a location to one
+or more parcel identifiers, then uses the applicable rules and restrictions to calculate building
+area, floors and setbacks. A separate language-model call supplies a lot-specific explanation
+\citep{urbex}. This account identifies which inputs a designer could inspect when questioning an
+answer. It gives no measured accuracy or turnaround time for a completed design.
+
+\subsection{What the reported time saving covers}
+
+In a separate interview, Juan Carlos Gallego Patiño estimated that assembling planning,
+environmental and cadastral constraints by hand took 8--10 hours. An unnamed vendor reduced that
+lookup to about 20 minutes, according to his account. The vendor's identity and the amount of
+checking are unknown, so assigning that speedup to Urbex would be unwarranted. What the team
+still wanted was to compare layouts and unit mixes within the retrieved constraints. He also
+described faster rendering with PromeAI, without giving a measured time or cost \citep{gallego}.
+
+\subsection{Data access and faster design iteration}
+
+Urbex described internal APIs. The proposed external connector would let Constructora Bolívar's
+application retrieve parcel-specific rules and calculated volumes when a designer asks a question.
+The teams also discussed fine-tuning. The meeting documents no completed external deployment,
+transfer of training rights or measured improvement from training \citep{urbex}. Keeping these
+uses distinct matters: retrieving a current zoning record can update an answer without retraining
+a model. If the system selects the wrong parcel or uses a superseded rule, a clear explanation can
+still lead a designer to size the project incorrectly.
+
+One promising use is to produce several layouts for a person to compare. A future professional
+evaluation could count how many distinct options a designer can verify in a fixed time, how many
+violate a binding constraint and how long corrections take. That would test the value of rapid
+iteration while keeping feasibility central to the result.
+
+\section{Conclusion}
+
+The best-supported takeoff claim is narrow: Togal saved time on selected quantities after a user
+corrected them. Bobyard customers report a practical benefit in bids they now have time to pursue,
+but the reviewed accounts leave checking time and accuracy uncertain. For Urbex, the vendor and
+developer describe a common need for parcel data, calculations and explanations that designers can
+trace. The available evidence leaves the speed and reliability of a complete design workflow open.
+Across the two cases, the most informative comparison follows the work to the decision the user
+actually needs to make.
+
+\clearpage
+
+\bibliographystyle{iclr2027_conference}
+\bibliography{references}
+\end{document}
