@@ -2,6 +2,8 @@
 
 **Question.** On the same 2D construction drawings, does a specialist AI tool reduce total takeoff time through review while producing quantities that meet the same accuracy rules?
 
+[Open the prepared participant packet](real-drawings/README.md) for the four drawing sets and assigned runs.
+
 ## Drawings and tools
 
 - Use four fresh drawing sets, two straightforward and two more demanding. A set can be one floor plan plus a schedule or detail if the task needs it. Use real drawings the team is allowed to process if possible. Choose bounded architectural quantities, such as two door or fixture counts, two wall runs, and two finish areas per set. State the scope, units, scale, and measurement rules in advance, including how to treat openings and which wall length to measure.

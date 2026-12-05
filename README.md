@@ -9,6 +9,7 @@ The project examines how Bobyard and Togal.AI count and measure quantities from 
 
 ## Project materials
 
+- [Run the real-drawing takeoff test](benchmark/real-drawings/README.md). The trial uses four Library of Congress survey packages, eight timed runs, and a common task and scoring rubric.
 - [Read the earlier working draft](final/report.pdf) or [open its source](final/report.md). It includes the team's original broader framing.
 - [Open the supplied final-report template](final/report-template.tex). The blank LaTeX template requires the course's ICLR style, math commands, and bibliography files.
 - [Review the research gaps](research-gaps.md) before drafting in the new template.
