@@ -82,8 +82,8 @@ time difference to practice \citep{marulanda,togalKansas}.
 
 A separate classroom study compared flooring takeoffs. Groups using Togal averaged 38.78 minutes
 versus 79.70 with Bluebeam. Both totals included a simulated change order and a check-and-sum step
-that averaged 4.15 versus 8.90 minutes. The accuracy difference was inconclusive. The result shows
-that the saving survived this particular check. Professional sign-off on a bid is a broader task
+that averaged 4.15 versus 8.90 minutes. That step accounts for 4.75 of the 40.92 minutes saved
+(11.6\%), leaving 36.17 minutes of the difference in other tasks. The accuracy difference was inconclusive
 \citep[Table 1]{zhao}.
 
 \textbf{Bobyard.} The company says its usual saving of 50--90\% varies with trade, drawing quality and
@@ -111,7 +111,8 @@ within illustrative absolute difference cutoffs of 2\%, 5\%, and 10\%.
 
 All 10 window counts matched exactly, but only one of three door counts did. For Type G
 doors, Togal returned 10 against a reference of six. Twelve of 15 area quantities were lower
-than the reference. Their median signed difference was $-3.38\%$. The largest discrepancy
+than the reference. Of the six area items outside 5\%, four were ceiling finishes, one a floor finish
+and one an exterior finish. Each category contained five items. The median signed difference across all 15 areas was $-3.38\%$. The largest discrepancy
 was the only length item: 2,699 versus 12,978 feet of base finish, about 10,279 feet short.
 An overall score of 20 of 29 within 5\% obscures that difference. The contractor reference can
 also contain error; the paper gives no correction times or unit prices \citep[Table 1]{sadeh}.
@@ -148,8 +149,10 @@ Single-swing doors & 3.3\% & 0.0\% \\
 In our November 19 interview, Orascom described takeoff as a bottleneck. A complete manual survey of a
 fully designed project with 500--1,000 drawings could take about eight weeks even in a favorable case.
 The speaker estimated that surveying used about 30\% of pricing labor. The first figure measures
-elapsed time and the second is a share of labor. The team saw faster takeoffs as a way to consider
-bids it would otherwise decline \citep{orascom}.
+elapsed time and the second is a share of labor. On that estimate, halving surveying hours would
+free about 15 hours per 100 pricing hours if the rest of the workflow took the same time. This
+illustrates what the interview estimate implies; Orascom had yet to measure a Bobyard saving.
+The team saw faster takeoffs as a way to consider bids it would otherwise decline \citep{orascom}.
 
 Orascom had shared Egyptian-format drawings with Bobyard and held workshops. Internal testing had yet
 to begin. The proposed pilot would reuse an executed project with known quantities and common unit
@@ -194,49 +197,44 @@ those hours, software and implementation costs, and any downstream rework.
 
 \section{Case 2. Urbex, parcel data and early design}
 
-\subsection{What Urbex offers and what the developer wants}
+\subsection{What the developer wants to verify}
 
-Urbex advertises a platform that aggregates real estate data in Colombia, checks planning rules,
-calculates how much building can fit on a lot (a \emph{cabida}), and lets users ask questions about
-the result \citep{urbexPlatform}. In our meeting, Constructora Bolívar described wanting these
-calculations inside its own design tools. Urbex explained that its system resolves a location to one
-or more parcel identifiers, then uses the applicable rules and restrictions to calculate building
-area, floors and setbacks. A separate language-model call supplies a lot-specific explanation
-\citep{urbex}. This account identifies which inputs a designer could inspect when questioning an
-answer. It gives no measured accuracy or turnaround time for a completed design.
+Urbex advertises a Colombian platform that combines parcel data, planning rules and calculations of
+what can fit on a lot (a \emph{cabida}) \citep{urbexPlatform}. Constructora Bolívar wanted to use those
+calculations inside its own design tools. Urbex described resolving a location to parcel identifiers,
+calculating building area, floors and setbacks, then using a language model to explain the results
+\citep{urbex}. A designer could inspect the parcel and rules behind an answer. The meeting supplied
+no timed example of a layout accepted by a planner.
 
-\subsection{What the reported time saving covers}
+\subsection{What the timing covers}
 
-In a separate interview, Juan Carlos Gallego Patiño estimated that assembling planning,
-environmental and cadastral constraints by hand took 8--10 hours. An unnamed vendor reduced that
-lookup to about 20 minutes, according to his account, implying roughly 7 hours 40 minutes to
-9 hours 40 minutes saved on that step. The vendor's identity and the amount of
-checking are unknown, so assigning that speedup to Urbex would be unwarranted. What the team
-still wanted was to compare layouts and unit mixes within the retrieved constraints. He also
-described faster rendering with PromeAI, without giving a measured time or cost \citep{gallego}.
+Juan Carlos Gallego Patiño separately estimated that gathering planning, environmental and cadastral
+constraints fell from 8--10 hours by hand to about 20 minutes with an unnamed vendor, a saving of
+roughly 7 hours 40 minutes to 9 hours 40 minutes on lookup. The notes leave the provider and checking
+time unspecified. They cannot attribute the gain to Urbex or extend it to the accepted layout. He
+also reported faster rendering with PromeAI without a measured time or cost \citep{gallego}.
 
-\subsection{Data access and faster design iteration}
+\subsection{Data access and design iteration}
 
-Urbex described internal APIs. The proposed external connector would let Constructora Bolívar's
-application retrieve parcel-specific rules and calculated volumes when a designer asks a question.
-The teams also discussed fine-tuning. The meeting documents no completed external deployment,
-transfer of training rights or measured improvement from training \citep{urbex}. Keeping these
-uses distinct matters: retrieving a current zoning record can update an answer without retraining
-a model. If the system selects the wrong parcel or uses a superseded rule, a clear explanation can
-still lead a designer to size the project incorrectly.
+Urbex described internal APIs and a proposed external connector through which Constructora Bolívar
+could retrieve current parcel rules and calculated volumes. The teams discussed fine-tuning, but the
+meeting documents no completed external deployment, training rights or measured training gain
+\citep{urbex}. The distinction matters in design: retrieving a revised zoning rule can update an
+answer without retraining. Selecting the wrong parcel can invalidate every layout explored.
 
-\paragraph{Where the interview evidence ends.} The design interviews document three different
-stages: gathering parcel constraints, generating a layout and checking whether it satisfies those
-constraints. Only the first has a reported duration, and the practitioner did not name the provider.
-The Urbex discussion shows which data the developer wanted to retrieve and why. The records contain
-neither a count of layouts accepted by a planner nor a time to the first accepted design.
-Consequently, the interviews support a finding about demand for traceable parcel data, while
-the size of any design-time saving remains unknown \citep{gallego,urbex}.
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{claim-support.pdf}
+\caption{Which claims do the numbers support? Each marker describes the evidence for that row.
+Measured means a published task comparison; reported means a practitioner account. A target is a
+proposed threshold. Open means the sources give no measured outcome. The last column names the
+limit even when a result was measured. Sources are cited in the two case studies.}
+\label{fig:claim-support}
+\end{figure}
 
 \section{Conclusion}
 
-The best-supported takeoff claim is narrow: Togal saved time on selected quantities after a user
-corrected them. Bobyard customers report a practical benefit in bids they now have time to pursue,
+Figure~\ref{fig:claim-support} summarizes both cases. Togal saved time on selected quantities after a user corrected them. Bobyard customers report a practical benefit in bids they now have time to pursue,
 but the reviewed accounts leave checking time and accuracy uncertain. For Urbex, the vendor and
 developer describe a common need for parcel data, calculations and explanations that designers can
 trace. The available evidence leaves the time to a planner-accepted design open.

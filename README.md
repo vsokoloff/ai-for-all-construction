@@ -8,6 +8,7 @@ Veronica Sokoloff Cortes, Felix Vogel, and Samih Sawiris
 ## Project materials
 
 - [Read the report](final/report.pdf) or [edit the LaTeX source](final/report.tex) and [bibliography](final/references.bib). [Download the complete Overleaf project](final/preconstruction-overleaf.zip).
+- [See which claims have measured outcomes and what remains unknown](published-case/figures/claim-support.pdf). [Chart data and source keys](published-case/claim-support.csv)
 - [Compare the speed claims and timing evidence](published-case/figures/claim-comparison.png). The [chart data](published-case/takeoff-time-evidence.csv) identify each source and what its clock covers.
 - [Read the cleaned interview notes](interviews/README.md) for Orascom, Juan Carlos Gallego Patiño, and Urbex with Constructora Bolívar.
 - [Reproduce the quantity comparison](published-case/README.md) using 29 published contractor and Togal quantities. [Sources and open questions](research-gaps.md)
@@ -25,6 +26,7 @@ python3 benchmark/score.py benchmark/pilot/observations.csv
 python3 -m pip install -r requirements.txt
 python3 published-case/plot_figures.py
 python3 published-case/plot_takeoff_time_evidence.py
+python3 published-case/plot_claim_support.py
 python3 final/build_report.py
 ~~~
 
