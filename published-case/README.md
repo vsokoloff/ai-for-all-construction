@@ -11,7 +11,11 @@ This small local comparison uses 29 pairs of published quantities from the same 
 
 For each row, calculate **100 × (Togal.AI − contractor) ÷ contractor**. Take the absolute value when applying a threshold. In Excel, enter `=(F2-E2)/E2` in G2, format the column as Percentage, and fill down to row 30. The analysis uses the unrounded deviations for threshold decisions.
 
-## Figures
+## Comparison of time-saving claims
+
+The [time comparison](figures/claim-comparison.pdf) draws on two academic studies, Togal’s summary of the fire station case, Bobyard’s product page, and Elite Landscaping’s reported times. The [source CSV](takeoff-time-evidence.csv) records the original numbers, units, comparison software, timing boundaries, and URLs. Run `python3 plot_takeoff_time_evidence.py` to rebuild the figure. The [report](../final/report.pdf) relates these timings to the accuracy results below.
+
+## Thurston Hall figures
 
 1. **How closely did Togal.AI match?** The bars show how many counts and areas matched exactly, differed by up to 5%, or were flagged. The door example shows both original quantities. The signed difference for every item is available in the workbook and CSV. [PDF](figures/quantity-agreement.pdf) · [PNG](figures/quantity-agreement.png)
 2. **A stricter cutoff flags more items.** Each bar shows the number of items that differ from the contractor’s quantity by more than the cutoff. All 29 line items are included. [PDF](figures/review-cutoffs.pdf) · [PNG](figures/review-cutoffs.png)
