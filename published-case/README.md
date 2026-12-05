@@ -13,7 +13,7 @@ For each row, calculate **100 × (Togal.AI − contractor) ÷ contractor**. Take
 
 ## Comparison of time-saving claims
 
-The [time comparison](figures/claim-comparison.pdf) draws on two academic studies, Togal’s summary of the fire station case, Bobyard’s product page, and Elite Landscaping’s reported times. The [source CSV](takeoff-time-evidence.csv) records the original numbers, units, comparison software, timing boundaries, and URLs. Run `python3 plot_takeoff_time_evidence.py` to rebuild the figure. The [report](../final/report.pdf) relates these timings to the accuracy results below.
+The [time comparison](figures/claim-comparison.pdf) draws on two academic studies, Togal’s summary of the fire station case, Bobyard’s product page, and Elite Landscaping’s reported times. The [source CSV](takeoff-time-evidence.csv) records the original numbers, units, comparison software, timing boundaries, and URLs. Run `python3 plot_takeoff_time_evidence.py` to rebuild the figure. The [report](../paper/report.pdf) relates these timings to the accuracy results below.
 
 ## Thurston Hall figures
 
