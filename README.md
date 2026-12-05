@@ -1,17 +1,19 @@
-# AI for All construction project
+# AI-assisted quantity takeoff in construction
 
-UChicago CMSC 13000, Autumn 2026. Team 12 was Veronica Sokoloff Cortes, Felix Vogel, and Samih Sawiris. The check-in listed the project as “AI in Construction/Data Centers.” The mid-quarter report was titled “AI and cost savings in construction.” [UChicago course listing](https://course-info.cs.uchicago.edu/static/cmsc-courses-descriptions.html) · [Project check-in](project-check-in.md)
+University of Chicago · CMSC 13000, AI for All · Autumn 2026  
+Veronica Sokoloff Cortes, Felix Vogel, and Samih Sawiris
 
-## Report and presentation
+**Research question:** How much time does AI-assisted takeoff save on 2D construction drawings once an estimator checks and corrects the quantities? How does agreement with a reference takeoff vary across counts, lengths, and areas?
 
-- [Read the existing report draft](final/report.pdf) or [open its source](final/report.md). The draft compares academic research, vendor materials, and practitioner interviews. Five body pages precede the references.
+The project examines how Bobyard and Togal.AI count and measure quantities from construction drawings during preconstruction. It draws on published studies, vendor claims, a reanalysis of 29 published quantity pairs, and an interview with Orascom Construction.
+
+## Project materials
+
+- [Read the earlier working draft](final/report.pdf) or [open its source](final/report.md). It includes the team's original broader framing.
 - [Open the supplied final-report template](final/report-template.tex). The blank LaTeX template requires the course's ICLR style, math commands, and bibliography files.
 - [Review the research gaps](research-gaps.md) before drafting in the new template.
 - [Reproduce the local comparison](published-case/README.md). The Excel workbook, CSV, and plotting scripts compare 29 published Togal.AI quantities with the contractor’s values for Thurston Hall.
-- [Open the editable presentation](https://chatgpt.com/space/page_9b9df986224481918b3a1d030dc61293) or [read the eight-slide PDF snapshot](presentation/ai-in-construction-and-data-centers.pdf). The two Thurston Hall charts are on slides 4 and 5. The viewer offers a PowerPoint export.
 - [Orascom follow-up draft](final/orascom-follow-up-draft.md). The draft asks for the pilot outcome, metric definitions, and permission to cite.
-
-The project uses published and interview evidence about Bobyard and Togal.AI. The local comparison recalculates published quantities, using a contractor's takeoff as the reference.
 
 ## Reproduce the analysis
 
@@ -29,13 +31,11 @@ The [benchmark instructions](benchmark/README.md) describe the synthetic drawing
 
 The college final-exam period runs December 8–11, 2026. The exact course slot, allotted presentation length, and submission details are in Canvas and remain unverified. [UChicago academic calendar](https://events.uchicago.edu/academic/calendar/year.php)
 
-## Where the project landed
+## Course milestones
 
-The proposal asked broadly whether AI could reduce construction costs and speed up projects, with data centers as a possible application. It proposed studying how Orascom and Weitz evaluate tools, including whether Bobyard outputs on completed work could be checked against known quantities and adapted to Egyptian standards. These were proposed methods. [Proposal text](project-proposal.md) · [Original proposal](https://docs.google.com/document/d/1HLUziJJzwOXPAfs5ANQLGfyiyzp6gRDdBhTDLX7rv2g)
+The original proposal explored construction AI and how contractors might test takeoff tools on completed projects. [Proposal text](project-proposal.md) · [Original proposal](https://docs.google.com/document/d/1HLUziJJzwOXPAfs5ANQLGfyiyzp6gRDdBhTDLX7rv2g) · [Project check-in](project-check-in.md)
 
 The mid-quarter report narrowed the study to **quantity takeoff**, the preconstruction task of counting and measuring elements from drawings. The team's comparison centered on **Bobyard and Togal.AI**. The professor's feedback called for comparing academic studies, vendor claims, and practitioner accounts using the same task and metric. Total takeoff time includes setup, checking, and corrections. The broader implications include labor cost, software cost, and whether a faster takeoff affects the project schedule. [Report text and working tab](mid-quarter-report.md) · [Revised Google Doc tab](https://docs.google.com/document/d/1bqa-yf1yvM1pfWrMDp3_nZuBSUWvgZju4VIRTbpaSts/edit?tab=t.5la8lwyodfml) · [Professor feedback notes](professor-feedback.md)
-
-A concise version of the research question is **how much time can AI-assisted quantity takeoff save on the same drawings after a human checks and corrects the output, and how does accuracy vary between counts, lengths, and areas?**
 
 ## Class requirements
 
@@ -63,7 +63,7 @@ The bundled [PDF from Downloads](mid-quarter-report-original.pdf) is four pages.
 
 The mid-quarter report reverses two RAG figures in one tab. Taiwo and colleagues report **5.2% for quality**, **9.4% for relevance**, and **4.8% for reproducibility** in construction-contract question answering. That study measured answer quality and did not time takeoffs. The original tabs and PDF are preserved as source snapshots. [Taiwo et al. preprint](https://arxiv.org/abs/2402.09939) · [Published paper](https://doi.org/10.1016/j.aej.2024.12.079)
 
-Additional references from the working report cover [construction AI opportunities and challenges](https://arxiv.org/abs/2310.04427), [BIM-based quantity takeoff](https://doi.org/10.1016/j.autcon.2023.105155), [symbol detection in construction diagrams](https://doi.org/10.1007/s10032-024-00492-9), [symbolic planning literature](https://doi.org/10.1145/3729529), [Autodesk's takeoff productivity presentation](https://www.autodesk.com/autodesk-university/class/Increase-Your-Estimating-Productivity-by-25-with-Autodesk-Takeoff-2023), and [JLL's data center outlook](https://www.jll.com/en-ca/insights/market-outlook/global-data-centers).
+Additional references cover BIM-based quantity takeoff, symbol detection in construction diagrams, and the digital takeoff baseline. [BIM takeoff](https://doi.org/10.1016/j.autcon.2023.105155) · [Symbol detection](https://doi.org/10.1007/s10032-024-00492-9) · [Autodesk takeoff presentation](https://www.autodesk.com/autodesk-university/class/Increase-Your-Estimating-Productivity-by-25-with-Autodesk-Takeoff-2023)
 
 ## What the interviews add
 
@@ -76,6 +76,5 @@ Additional references from the working report cover [construction AI opportuniti
 - The November 19 Orascom meeting is documented from the original notes and transcript excerpts supplied by Veronica. The lot-feasibility interview is documented from Veronica’s earlier notes.
 - Orascom's Bobyard pilot results and the effect of adaptation to Egyptian drawing conventions remain unverified. The project's published and practitioner evidence supports conclusions about specific takeoff tasks, review needs, and adoption decisions.
 - UChicago Canvas requires sign-in, so the current course announcement, exact final presentation time, and submission status could not be confirmed there. The connected Outlook mailbox also requires reauthentication.
-- The recovered project studied available AI tools. If ASI means artificial superintelligence, the recovered documents support discussing it as a future implication only.
 
 Earlier drafting chats remain available in [Write AI Construction Section](https://chatgpt.com/c/6ad3a384-26dc-83e9-a065-ffea8af12019) and [Update report draft](https://chatgpt.com/c/6aeba6c9-c3e8-83e9-83bd-44acf29e7045).

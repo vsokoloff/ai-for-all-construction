@@ -4,7 +4,7 @@
 
 How much time can AI-assisted takeoff save on 2D construction drawings once an estimator has checked and corrected the quantities? How does agreement with a reference takeoff vary across counts, lengths, and areas?
 
-The project studies preconstruction estimating. Data centers are the original motivation and a possible setting for future evaluation. A claim about construction cost or schedule would require project-level evidence.
+The project studies the counting and measurement work that feeds a construction estimate. A claim about bid cost or site schedule would require additional project-level evidence.
 
 ## Evidence on hand
 
