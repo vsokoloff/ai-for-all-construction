@@ -2,6 +2,7 @@
 
 import csv
 from decimal import Decimal
+from math import comb
 from pathlib import Path
 from statistics import median
 
@@ -71,6 +72,17 @@ def main():
     for row in summary:
         measures = [row[key] for key in ("rows", "exact", "within_2_pct", "within_5_pct", "within_10_pct")]
         print(f"{row['unit']:4}" + "".join(f"{value:>9}" for value in measures))
+
+    areas = next(row for row in summary if row["unit"] == "SF")
+    below = areas["below_reference"]
+    above = areas["above_reference"]
+    non_ties = below + above
+    possible = 2 ** non_ties
+    lower_side_p = sum(comb(non_ties, k) for k in range(below, non_ties + 1)) / possible
+    two_sided_p = min(1, 2 * sum(comb(non_ties, k)
+                                for k in range(max(below, above), non_ties + 1)) / possible)
+    print(f"Exploratory area sign test ({below}/{non_ties} below among non-ties): "
+          f"one-sided p={lower_side_p:.4f}, two-sided p={two_sided_p:.4f}")
 
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@ University of Chicago · CMSC 13000, AI for All · Autumn 2026
 
 ## Abstract
 
-Estimators use construction drawings to count and measure the materials in a bid. We compared claims about two AI-assisted takeoff tools with published studies and contractor accounts, asking how much time was saved after checking and corrections. In a single-operator study, two fire station plans took 37 minutes in Togal.AI including manual adjustments, compared with 155 minutes in On-Screen Takeoff. Bobyard customers also reported faster takeoffs, with limited detail on review time. In our reanalysis of 29 published Togal.AI–contractor quantity pairs from Thurston Hall, 11 of 13 counts matched exactly and 12 of 15 areas were lower. The evidence supports time savings on specific tasks. Time through final bid approval and professional performance across projects remain open questions.
+At Thurston Hall, Togal.AI reported lower quantities than the contractor for 12 of 15 area items. An exploratory exact sign test gave p = 0.035 two-sided under independent, equally likely error directions. The single length item, base finish, was 79% below the contractor’s quantity. These results suggest a risk of carrying too little material into a bid at fixed unit prices. Our reanalysis covers one building and does not measure bid prices. In a separate two-plan study, Togal.AI took 37 minutes including adjustments versus 155 with On-Screen Takeoff. Bobyard customers reported faster takeoffs, with limited detail on review time.
 
 **Keywords** · Quantity takeoff, construction estimating, preconstruction, artificial intelligence
 
@@ -25,7 +25,7 @@ Marulanda and colleagues compared Togal.AI with On-Screen Takeoff on selected ar
 
 **Timing evidence.** For each comparison we recorded the task, baseline, and stopping point. We distinguished time to the first automated output, time including checks or manual adjustments, and time through final bid approval. A step absent from the source remains unknown. For comparisons with two reported durations we calculated time saved as 100 × (manual minutes − assisted minutes) ÷ manual minutes. We treated the Togal fire-station headline and its source study as one observation [1–2]. The review uses the team's documented sources and is descriptive. We report individual cases because they differ in scope and timing.
 
-**Quantity agreement.** We used the 29 contractor–Togal.AI pairs in Sadeh and colleagues' Table 1 [3]. For each row we calculated signed deviation as 100 × (Togal.AI − contractor) ÷ contractor. We summarized exact matches, median signed and absolute deviations, and the number of rows within illustrative absolute deviations of 2%, 5%, and 10%. We calculated threshold decisions before rounding and grouped rows by measurement type. The contractor values are a reference that can contain error.
+**Quantity agreement.** We used the 29 contractor–Togal.AI pairs in Sadeh and colleagues' Table 1 [3]. Signed deviation is 100 × (Togal.AI − contractor) ÷ contractor. By measurement type, we report signed and absolute deviations, exact matches, and the shares within 2%, 5%, and 10% before rounding. For the area items, we used an exploratory exact sign test that excludes ties. Its null assumes independent items and an equal chance of deviating above or below the contractor reference.
 
 **Practitioner evidence.** We used the Orascom interview to understand how a contractor planned to evaluate Bobyard and check a takeoff [6]. Two other practitioner conversations covered lot feasibility and early design [7, 13]. They inform the discussion of how operators can trace an output to its source. Vendor-published customer accounts supply additional adoption context [5, 8–9, 11–12].
 
@@ -53,13 +53,13 @@ Bobyard advertises a 50–90% time saving that it says varies with trade, drawin
 
 <!-- pagebreak -->
 
-### 5.2 Agreement with contractor quantities
+### 5.2 Area quantities tended to come in low
 
-![Figure 2. Agreement with the contractor's takeoff at the illustrative 5% cutoff. Source [3, Table 1].](../published-case/figures/quantity-agreement.png)
+Togal.AI came in below the contractor on 12 of 15 area items, including all five floor finishes and all five ceiling finishes. The median signed area deviation was −3.38%. Under the sign test's assumptions, the chance of 12 or more below reference was 1.76% (one-sided p = 0.0176, two-sided p = 0.0352). The calculation is suggestive because the items come from one project and can share sources of error [3].
 
-All 10 window counts and one of three door counts matched exactly. For one door type, Togal.AI returned 10 against six in the contractor's takeoff (+66.67%). Both the median signed and median absolute deviations for counts were 0%. Twelve of 15 area items fell below the reference. Their median signed deviation was −3.38% and median absolute deviation was 3.49% [3].
+![Figure 2. Each bar shows one area item’s signed percentage deviation from the contractor’s quantity. Source [3, Table 1].](../published-case/figures/area-direction.png)
 
-A 2% cutoff flags 13 of the 29 items, compared with nine at 5% and four at 10%. Each cutoff describes agreement with the contractor's quantities on this project [3].
+Base finish, the only length item, came in at 2,699.32 ft versus 12,978 ft, a shortfall of 10,278.68 ft (79.20%). Window counts matched exactly for all 10 types. Two of three door counts differed, including one overcount of 10 versus six. The 20 of 29 items within 5% measure agreement across the whole list and leave the direction and magnitude of individual discrepancies unstated [3].
 
 **Table 1.** Line items within each absolute deviation cutoff [3].
 
@@ -68,8 +68,6 @@ A 2% cutoff flags 13 of the 29 items, compared with nine at 5% and four at 10%. 
 | Count | 11/13 | 11/13 | 11/13 | 12/13 |
 | Area | 0/15 | 5/15 | 9/15 | 13/15 |
 | Length | 0/1 | 0/1 | 0/1 | 0/1 |
-
-Coastal reported 97% accuracy with its prior manual takeoff software and 98% with Togal, with the denominator and tolerance unspecified. Orascom proposed a 98% target for evaluating Bobyard and had yet to score the tool at the time of the interview. Neither percentage can be reproduced from the reported information [6, 11].
 
 ### 5.3 Synthetic pilot
 
@@ -81,7 +79,9 @@ One GPT-6.1 Terra invocation returned all 12 reference quantities exactly on the
 
 ### 6.1 Implications for estimating teams
 
-The fire station and classroom studies show that a time advantage can survive particular correction or checking steps. The Thurston Hall results show why the type of quantity matters for review. In the takeoff-specific interview, Orascom estimated that surveying used roughly 30% of pricing labor. It described about eight weeks of elapsed time in a favorable case for a fully designed 500–1,000 drawing project, and an initial check of about 10% of a third-party takeoff. The planned Bobyard pilot targeted 98% accuracy within 48 hours. Its scoring denominator, timing boundaries, and outcome remain unverified [6].
+At fixed positive unit prices, an understated quantity lowers the corresponding bid line if it goes uncorrected. A contractor awarded the job could then have less money budgeted for that item than the work requires. Thurston Hall gives no unit prices or bid outcomes, so the cash exposure remains unknown. The fire station and classroom studies show that time savings can survive some review steps [1, 3, 10].
+
+Orascom estimated that surveying used roughly 30% of pricing labor and could take about eight weeks on a fully designed 500–1,000 drawing project in a favorable case. It described checking roughly 10% of a third-party takeoff and proposed a Bobyard target of 98% accuracy within 48 hours. Coastal reported 97% with prior software and 98% with Togal. Neither account defines the denominator or tolerance, and Orascom’s pilot outcome remains unverified [6, 11].
 
 Elite Landscaping and Smith & Enright described greater bidding capacity with Bobyard. Select Painting reported quicker estimating with Togal [5, 8–9]. Coastal reported close to $1 million in first-year savings and helped launch Togal. The vendor's 13,920 annual hours saved across takeoff, file handling, and collaboration imply roughly $72 per hour at that headline value. Software, implementation, and final-review costs are unspecified. Estimating net savings would require those costs and verified labor and rework time on comparable jobs [11–12].
 
@@ -93,7 +93,7 @@ The timed comparisons cover selected tasks and operators. Thurston Hall contribu
 
 ## 7. Conclusion and future work
 
-AI-assisted takeoff can save time after checks on some bounded tasks. Counts and areas had different patterns of agreement at Thurston Hall, including two door-count misses and a tendency toward lower area values. We expect the time benefit to vary with drawing complexity, the type of quantity, and the amount of checking. The next test is a matched comparison in which professional estimators complete the same tasks to the same quality standard. It should record setup, first pass, review, and sign-off separately for each workflow.
+AI-assisted takeoff can save time after checks on some bounded tasks. At Thurston Hall, the direction of area deviations suggests a risk of underpricing affected bid lines. A matched field comparison should track signed quantity differences and review time across independent projects. With unit prices, that comparison could also estimate how much correcting those quantities changes the bid.
 
 **Data and code availability.** The repository contains the analysis scripts, extracted quantities and timing sources, pilot records, drawings and blank trial logs. [Study repository](https://github.com/vsokoloff/ai-for-all-construction)
 
