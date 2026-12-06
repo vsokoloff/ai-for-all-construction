@@ -9,8 +9,8 @@ How much time can AI save when estimators count and measure items from 2D constr
 
 ## What the study found
 
+- At Thurston Hall, Togal.AI reported lower quantities than the contractor for 12 of 15 area items. The only length item, base finish, was 79% below the reference. Uncorrected shortfalls can lower the affected bid lines at fixed unit prices. The area pattern is suggestive and comes from one building. [Data and analysis](published-case/README.md)
 - One published fire-station comparison reported 37 minutes with Togal.AI, including manual adjustments, versus 155 minutes with On-Screen Takeoff. A separate classroom flooring study also reported a time saving through its check-and-sum step. [Timing data and sources](published-case/takeoff-time-evidence.csv)
-- In our reanalysis of 29 published quantities from Thurston Hall, 11 of 13 counts matched the contractor exactly and 12 of 15 areas were lower. The case includes one length item. [Data and analysis](published-case/README.md)
 - Bobyard customers reported faster takeoffs. The accounts reviewed leave correction time unclear. Orascom's interview describes a planned pilot and its acceptance target. [Practitioner evidence](interviews/README.md)
 
 ## Study materials
@@ -20,7 +20,7 @@ How much time can AI save when estimators count and measure items from 2D constr
 | [Paper](paper/report.md) | Abstract, introduction, related work, methods, experimental setup, results, discussion, conclusion, and references |
 | [Published-case analysis](published-case/README.md) | Original sources, transcribed quantities, time comparisons, scripts, and figures |
 | [Practitioner interviews](interviews/README.md) | Takeoff review practices and related preconstruction workflows |
-| [Real-drawing protocol](benchmark/real-drawings/README.md) | Four Library of Congress drawing packages, eight planned runs, task cards, and blank logs |
+| [Archived classroom protocol](benchmark/real-drawings/README.md) | Four Library of Congress drawing packages, task cards, and blank logs from an earlier proposal |
 | [Synthetic benchmark](benchmark/README.md) | Practice drawings, scoring code, and a completed first-pass vision-model pilot |
 | [Research gaps](research-gaps.md) | Questions for professional trials and further source checks |
 | [Course project records](final/README.md) | LaTeX course report on takeoff and parcel feasibility, Overleaf package, and project milestones |

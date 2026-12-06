@@ -1,4 +1,4 @@
-"""Build two classroom figures from the original Thurston Hall quantities."""
+"""Build figures from the original Thurston Hall quantities."""
 
 import csv
 
@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from matplotlib.ticker import PercentFormatter
 
-from analyze import HERE, THRESHOLDS, analyze
+from analyze import HERE, THRESHOLDS, analyze, signed_deviation
 
 INK = "#182b3a"
 MUTED = "#455a69"
@@ -36,6 +36,25 @@ def save(figure, name):
     for extension in ("png", "pdf"):
         figure.savefig(OUTPUT / f"{name}.{extension}", dpi=300, facecolor="white")
     plt.close(figure)
+
+
+def area_direction_plot(rows):
+    deviations = sorted(float(signed_deviation(row)) for row in rows if row["unit"] == "SF")
+    below = sum(value < 0 for value in deviations)
+    figure, ax = plt.subplots(figsize=(8.4, 2.6))
+    figure.subplots_adjust(left=0.1, right=0.982, bottom=0.20, top=0.69)
+    figure.text(0.018, 0.9, f"{below} of {len(deviations)} area quantities were lower", size=15, weight="bold")
+    figure.text(0.018, 0.797, "Togal.AI compared with the contractor’s quantities at Thurston Hall", color=MUTED)
+    ax.bar(range(len(deviations)), deviations,
+           color=[FLAGGED if value < 0 else CLOSE for value in deviations], width=0.72, zorder=3)
+    ax.axhline(0, color=INK, linewidth=0.8, zorder=4)
+    ax.yaxis.set_major_formatter(PercentFormatter(100, decimals=0))
+    ax.set_xticks([])
+    ax.set_xlabel("Area line items, ordered by signed deviation")
+    ax.grid(axis="y", color=GRID, linewidth=0.7, zorder=0)
+    ax.spines[["top", "right", "left", "bottom"]].set_visible(False)
+    ax.tick_params(axis="y", length=0)
+    save(figure, "area-direction")
 
 
 def agreement_plot(rows, groups):
@@ -118,6 +137,7 @@ def main():
     _, summary = analyze(rows)
     groups = {row["unit"]: row for row in summary}
     OUTPUT.mkdir(exist_ok=True)
+    area_direction_plot(rows)
     agreement_plot(rows, groups)
     cutoff_plot(groups)
 

@@ -1,10 +1,12 @@
-# Real-drawing takeoff test
+# Archived classroom takeoff protocol
 
-Veronica coordinates and scores. Samih and Felix each run four short takeoffs. Each measured house is tested once by each workflow, by different people. The [participant task cards](TASKS.md) define 24 quantities across the four cases.
+The study team set this classroom proposal aside. Student timings would combine learning to estimate with the effect of the software. The packet preserves the drawings, task cards, and procedures from that proposal. A field comparison of professional performance would use experienced estimators and an independently checked reference.
+
+The original classroom design called for two operators, one coordinator, and two workflows per drawing. The [participant task cards](TASKS.md) define 24 quantities across the four cases.
 
 ## Run order
 
-| Round | Drawing and case | Samih | Felix |
+| Round | Drawing and case | Operator A | Operator B |
 | --- | --- | --- | --- |
 | 1 | [R1 Matsell Cottage](drawings/R1-matsell-cottage.pdf), single floor | R1-M · Manual | R1-A · AI-assisted |
 | 2 | [R3 Winters Lane](drawings/R3-winters-lane.pdf), two floors on one page | R3-A · AI-assisted | R3-M · Manual |
@@ -22,7 +24,7 @@ Both operators should practice once with both methods before round 1. The repo h
 
 ## Score after both operators finish
 
-Veronica has a separate reference key with drawing locations and calculations. The participant packet contains the drawings, task cards, and blank logs. The class repo also includes a Python scorer. Transfer each operator's completed rows into one copy of each CSV, retaining the given IDs. [Scoring protocol](../paired-trial.md#results-to-collect)
+The protocol calls for a separate reference key with drawing locations and calculations. The participant packet contains the drawings, task cards, and blank logs. The class repo also includes a Python scorer. Transfer each operator's completed rows into one copy of each CSV, retaining the given IDs. [Scoring protocol](../paired-trial.md#results-to-collect)
 
 Counts must match exactly. Lengths and areas use an illustrative ±5% tolerance. To pass a run, all six final quantities must meet their rule and there must be no extra or duplicate line items. Compare total time on each drawing when both runs pass. Review changes, source traceability, and incomplete runs are also recorded. R4-A1 checks whether a quantity can be traced to both floor plans and the appropriate schedule row, following the source-grounding idea from the [preconstruction interviews](../../research-gaps.md#upstream-practitioner-context).
 

@@ -27,6 +27,7 @@ BODY = ParagraphStyle("body", fontName="Helvetica", fontSize=10.8, leading=15.4,
 CELL = ParagraphStyle("cell", parent=BODY, fontSize=9.5, leading=12.5, spaceAfter=0)
 CAPTION = ParagraphStyle("caption", parent=BODY, textColor=MUTED, fontSize=8.4,
                          leading=10.5, spaceBefore=3, spaceAfter=8)
+REFERENCE = ParagraphStyle("reference", parent=BODY, fontSize=10.2, leading=14.2, spaceAfter=7)
 FIGURE = re.compile(r"!\[(.+)\]\(([^\n)]+)\)")
 
 
@@ -75,7 +76,7 @@ def story(text):
             yield Paragraph(markup(title), {"#": TITLE, "##": SECTION, "###": SUBHEAD}[heading])
         elif re.match(r"^\d+\. ", block):
             for source in block.splitlines():
-                yield Paragraph(markup(source), BODY)
+                yield Paragraph(markup(source), REFERENCE)
         else:
             yield Paragraph("<br/>".join(markup(line.strip()) for line in block.splitlines()), BODY)
 
