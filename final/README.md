@@ -4,7 +4,9 @@ These documents cover the University of Chicago AI for All project. The [quantit
 
 ## Preconstruction course report
 
-The course report compares two cases, quantity takeoff and parcel feasibility. Open the [PDF](report.pdf), [LaTeX source](report.tex), or [Overleaf project](preconstruction-overleaf.zip). To rebuild the course PDF and archive, run `python3 final/build_report.py` from the repository root with pdfLaTeX, BibTeX, and latexmk installed.
+The course report compares quantity takeoff and parcel feasibility. [PDF](report.pdf) · [LaTeX source](report.tex) · [Overleaf project](preconstruction-overleaf.zip) · [Editable PowerPoint summary slide](preconstruction-summary-slide.pptx)
+
+To rebuild the course PDF and archive, run `python3 final/build_report.py` from the repository root with pdfLaTeX, BibTeX, and latexmk installed. To regenerate the evidence map from its source data, run `python3 published-case/plot_claim_support.py` with Matplotlib installed. [Evidence map and data](../published-case/README.md#which-claims-do-the-numbers-support)
 
 ## Project records
 
