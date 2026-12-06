@@ -91,13 +91,19 @@ The lot-feasibility conversations suggest a way to make outputs easier to review
 
 The timed comparisons cover selected tasks and operators. Thurston Hall contributes one project and one length measurement, with no item-level time through review. The vendor accounts offer little detail on equivalent jobs or stopping rules. This evidence leaves tool-to-tool rankings, full bid turnaround, and downstream construction costs uncertain.
 
+A second limitation is that we did not isolate the effect of the model from the workflow around it, or measure the cost of either. Handoff-H1 combines specialized vision models with agents that read plans and call measurement tools. Its vendor-authored benchmark found higher material coverage but lower quantity precision than independent estimators. That comparison cannot tell us how much improvement came from training rather than from the tools and workflow [16]. The reported $1 million in the Coastal case was a savings claim, not the price of the software [11–12].
+
+<!-- pagebreak -->
+
 ## 7. Conclusion and future work
 
 AI-assisted takeoff can save time after checks on some bounded tasks. Counts and areas had different patterns of agreement at Thurston Hall, including two door-count misses and a tendency toward lower area values. We expect the time benefit to vary with drawing complexity, the type of quantity, and the amount of checking. The next test is a matched comparison in which professional estimators complete the same tasks to the same quality standard. It should record setup, first pass, review, and sign-off separately for each workflow.
 
-**Data and code availability.** The repository contains the analysis scripts, extracted quantities and timing sources, pilot records, drawings and blank trial logs. [Study repository](https://github.com/vsokoloff/ai-for-all-construction)
+We would also test whether a model fine-tuned on estimator corrections improves the same takeoff workflow. Bridgewater AIA Labs offers an example in another industry. The team used Thinking Machines Lab's Tinker platform to fine-tune Qwen3-235B with expert-labeled financial documents. Across six held-out tasks, it reported 84.7% average accuracy versus 78.2% for GPT-5.5 and a “13.8x reduction in inference costs per task” [17]. That is a finance result, not a prediction for construction.
 
-<!-- pagebreak -->
+For takeoff, we would test a frontier model, a smaller open-weight base model, and the same smaller model fine-tuned on estimator corrections. All three would use the same tools, rules, and review process on unseen projects. The base-versus-tuned comparison isolates what training adds; the frontier comparison asks whether the smaller specialist can reduce human correction time without missing more items or producing worse quantities. We would track text and image tokens across all calls, including retries, or GPU time for self-hosting. We would compare cost per takeoff that passes review, counting estimator time and spreading labeling, training, and maintenance over the expected number of jobs. A verified subscription or contract quote would serve as the commercial comparison.
+
+**Data and code availability.** The repository contains the analysis scripts, extracted quantities and timing sources, pilot records, drawings and blank trial logs. [Study repository](https://github.com/vsokoloff/ai-for-all-construction)
 
 ## References
 
@@ -116,3 +122,5 @@ AI-assisted takeoff can save time after checks on some bounded tasks. Counts and
 13. Urbex and Constructora Bolívar. Team meeting notes on lot data, a proposed connector and planning workflows. Unpublished project notes. [Urbex public product description](https://www.urbex.com.co/)
 14. Vogel, F., Sokoloff Cortes, V., & Sawiris, S. (2026). Synthetic quantity takeoff pilot. [Procedure and saved outputs](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark#completed-pilot)
 15. Library of Congress. Historic American Buildings Survey drawings for Matsell Cottage, 182 Zane Street, 19 Winters Lane, and the Lockmaster's House at Lock and Dam No. 11. [Survey citations and paired trial protocol](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark/real-drawings#drawing-sources)
+16. Handoff. (2026). Handoff-H1: An Orchestrated Vision-Agent System for Material Quantity Takeoff from Construction Blueprints. [Preprint, Table 1 and limitations](https://arxiv.org/html/2608.15032v1)
+17. Su, S., Zhu, K., Xiao, E., Alur, R., & Kang, D. (2026). Learning to Replicate Expert Judgment in Financial Tasks. Bridgewater AIA Labs, in collaboration with Thinking Machines Lab. [Study and training recipe](https://thinkingmachines.ai/news/learning-to-replicate-expert-judgment-in-financial-tasks/)
