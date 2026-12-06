@@ -37,7 +37,7 @@ The Thurston Hall reanalysis contains 13 counts, 15 areas, and one length from t
 
 The exploratory synthetic pilot used one general-purpose vision-model invocation on two generated plans. Each plan had two count, two length, and two area tasks. The drawing generator provided reference quantities. The pilot saved first-pass outputs only [14].
 
-The proposed real-drawing trial uses four Historic American Buildings Survey drawing packages [15]. Each package has six tasks and is assigned to both workflows, with different operators. Each operator uses the manual digital baseline twice and the same AI-assisted tool twice. They record setup, first pass, and review separately and save drawing locations for verification. Final checks require exact counts, areas and lengths within an illustrative 5% tolerance, and no extra or duplicate items. The protocol reports every run and compares paired times through review when both runs pass. The packet contains assignments, drawings, and blank logs.
+We rely on published timing comparisons for takeoff performance. The team set aside an earlier classroom trial because timing students would combine the time needed to learn estimating with the effect of the software. Its drawing packet is available as a record of the proposed procedure [15].
 
 <!-- pagebreak -->
 
@@ -87,17 +87,25 @@ Orascom estimated that surveying used roughly 30% of pricing labor and could tak
 
 Elite Landscaping and Smith & Enright described greater bidding capacity with Bobyard. Select Painting reported quicker estimating with Togal [5, 8–9]. Coastal reported close to $1 million in first-year savings and helped launch Togal. The vendor's 13,920 annual hours saved across takeoff, file handling, and collaboration imply roughly $72 per hour at that headline value. Software, implementation, and final-review costs are unspecified. Estimating net savings would require those costs and verified labor and rework time on comparable jobs [11–12].
 
-The lot-feasibility conversations suggest a way to make outputs easier to review. Trace a quantity back to its plan, schedule, or dimension chain so a reviewer can check where it came from. The proposed trial includes a window quantity and area that require checking both floor plans and a schedule [7, 13, 15].
+The lot-feasibility conversations suggest a way to make outputs easier to review. Trace a quantity back to its plan, schedule, or dimension chain so a reviewer can check where it came from. For example, a window-area total can be checked against the opening counts on the floor plans and the dimensions in the schedule [7, 13, 15].
 
 ### 6.2 Limitations
 
 The timed comparisons cover selected tasks and operators. Thurston Hall contributes one project and one length measurement, with no item-level time through review. The vendor accounts offer little detail on equivalent jobs or stopping rules. This evidence leaves tool-to-tool rankings, full bid turnaround, and downstream construction costs uncertain.
 
+A second limitation is that we did not isolate the effect of the model from the workflow around it, or measure the cost of either. Handoff-H1 combines specialized vision models with agents that read plans and call measurement tools. Its vendor-authored benchmark found higher material coverage but lower quantity precision than independent estimators. That comparison cannot tell us how much improvement came from training rather than from the tools and workflow [16]. The reported $1 million in the Coastal case was a savings claim, not the price of the software [11–12].
+
+<!-- pagebreak -->
+
 ## 7. Conclusion and future work
 
-AI-assisted takeoff can save time after checks on some bounded tasks. At Thurston Hall, the direction of area deviations suggests a risk of underpricing affected bid lines. A matched field comparison should track signed quantity differences and review time across independent projects. With unit prices, that comparison could also estimate how much correcting those quantities changes the bid.
+AI-assisted takeoff can save time after checks on some bounded tasks. At Thurston Hall, the direction of area deviations suggests a risk of underpricing affected bid lines. Future field research could ask professional estimators to run matched workflows, with an independently checked reference, and track review time and signed differences across projects. With unit prices, that comparison could estimate how corrections change the bid.
 
-**Data and code availability.** The repository contains the analysis scripts, extracted quantities and timing sources, pilot records, drawings and blank trial logs. [Study repository](https://github.com/vsokoloff/ai-for-all-construction)
+We would also test whether a model fine-tuned on estimator corrections improves the same takeoff workflow. Bridgewater AIA Labs offers an example in another industry. The team used Thinking Machines Lab's Tinker platform to fine-tune Qwen3-235B with expert-labeled financial documents. Across six held-out tasks, it reported 84.7% average accuracy versus 78.2% for GPT-5.5 and a “13.8x reduction in inference costs per task” [17]. That is a finance result, not a prediction for construction.
+
+For takeoff, we would test a frontier model, a smaller open-weight base model, and the same smaller model fine-tuned on estimator corrections. All three would use the same tools, rules, and review process on unseen projects. The base-versus-tuned comparison isolates what training adds; the frontier comparison asks whether the smaller specialist can reduce human correction time without missing more items or producing worse quantities. We would track text and image tokens across all calls, including retries, or GPU time for self-hosting. We would compare cost per takeoff that passes review, counting estimator time and spreading labeling, training, and maintenance over the expected number of jobs. A verified subscription or contract quote would serve as the commercial comparison.
+
+**Data and code availability.** The repository contains the analysis scripts, extracted quantities and timing sources, pilot records, and archived classroom packet. [Study repository](https://github.com/vsokoloff/ai-for-all-construction)
 
 <!-- pagebreak -->
 
@@ -118,3 +126,5 @@ AI-assisted takeoff can save time after checks on some bounded tasks. At Thursto
 13. Urbex and Constructora Bolívar. (2026, December 3). Demonstration and discussion on lot data and a proposed connector. Unpublished Granola meeting notes. [Urbex public product description](https://www.urbex.com.co/)
 14. Vogel, F., Sokoloff Cortes, V., & Sawiris, S. (2026). Synthetic quantity takeoff pilot. [Procedure and saved outputs](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark#completed-pilot)
 15. Library of Congress. Historic American Buildings Survey drawings for Matsell Cottage, 182 Zane Street, 19 Winters Lane, and the Lockmaster's House at Lock and Dam No. 11. [Survey citations and paired trial protocol](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark/real-drawings#drawing-sources)
+16. Handoff. (2026). Handoff-H1: An Orchestrated Vision-Agent System for Material Quantity Takeoff from Construction Blueprints. [Preprint, Table 1 and limitations](https://arxiv.org/html/2608.15032v1)
+17. Su, S., Zhu, K., Xiao, E., Alur, R., & Kang, D. (2026). Learning to Replicate Expert Judgment in Financial Tasks. Bridgewater AIA Labs, in collaboration with Thinking Machines Lab. [Study and training recipe](https://thinkingmachines.ai/news/learning-to-replicate-expert-judgment-in-financial-tasks/)
