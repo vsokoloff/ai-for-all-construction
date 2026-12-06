@@ -8,6 +8,7 @@ Veronica Sokoloff Cortes, Felix Vogel, and Samih Sawiris
 ## Project materials
 
 - [Read the report](final/report.pdf) or [edit the LaTeX source](final/report.tex) and [bibliography](final/references.bib). [Download the complete Overleaf project](final/preconstruction-overleaf.zip).
+- [Download the editable summary slide](final/preconstruction-summary-slide.pptx).
 - [See which claims have measured outcomes and what remains unknown](published-case/figures/claim-support.pdf). [Chart data and source keys](published-case/claim-support.csv)
 - [Compare the speed claims and timing evidence](published-case/figures/claim-comparison.png). The [chart data](published-case/takeoff-time-evidence.csv) identify each source and what its clock covers.
 - [Read the cleaned interview notes](interviews/README.md) for Orascom, Juan Carlos Gallego Patiño, and Urbex with Constructora Bolívar.
