@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from matplotlib.ticker import PercentFormatter
 
-from analyze import HERE, THRESHOLDS, analyze, signed_deviation
+from analyze import HERE, THRESHOLDS, analyze, area_finish_summary, signed_deviation
 
 INK = "#182b3a"
 MUTED = "#455a69"
@@ -39,21 +39,27 @@ def save(figure, name):
 
 
 def area_direction_plot(rows):
-    deviations = sorted(float(signed_deviation(row)) for row in rows if row["unit"] == "SF")
-    below = sum(value < 0 for value in deviations)
     figure, ax = plt.subplots(figsize=(8.4, 2.6))
-    figure.subplots_adjust(left=0.1, right=0.982, bottom=0.20, top=0.69)
-    figure.text(0.018, 0.9, f"{below} of {len(deviations)} area quantities were lower", size=15, weight="bold")
-    figure.text(0.018, 0.797, "Togal.AI compared with the contractor’s quantities at Thurston Hall", color=MUTED)
-    ax.bar(range(len(deviations)), deviations,
-           color=[FLAGGED if value < 0 else CLOSE for value in deviations], width=0.72, zorder=3)
-    ax.axhline(0, color=INK, linewidth=0.8, zorder=4)
+    figure.subplots_adjust(left=0.10, right=0.98, bottom=0.25, top=0.72)
+    figure.text(0.018, 0.89, "Which area quantities need a second look?", size=15, weight="bold")
+    figure.text(0.018, 0.78, "Thurston Hall · each bar is one item · shading marks the illustrative ±5% band", color=MUTED)
+    ax.axhspan(-5, 5, color="#e4f1eb", zorder=0)
+    positions, labels = [], []
+    left = 0
+    for group in area_finish_summary(rows):
+        values = sorted(float(signed_deviation(row)) for row in rows if row["category"] == group["finish"])
+        ax.bar(range(left, left + len(values)), values, color=INK, width=0.76, zorder=2)
+        positions.append(left + (len(values) - 1) / 2)
+        label = group["finish"].split()[0]
+        labels.append(f"{label} finishes\n{group['within_5_pct']} of {len(values)} within 5%")
+        left += len(values) + 1
+    ax.axhline(0, color=INK, linewidth=0.7)
+    ax.set_ylabel("Signed difference")
     ax.yaxis.set_major_formatter(PercentFormatter(100, decimals=0))
-    ax.set_xticks([])
-    ax.set_xlabel("Area line items, ordered by signed deviation")
-    ax.grid(axis="y", color=GRID, linewidth=0.7, zorder=0)
-    ax.spines[["top", "right", "left", "bottom"]].set_visible(False)
-    ax.tick_params(axis="y", length=0)
+    ax.set_yticks([-10, -5, 0, 5, 10])
+    ax.set_xticks(positions, labels)
+    ax.spines[:].set_visible(False)
+    ax.tick_params(length=0)
     save(figure, "area-direction")
 
 

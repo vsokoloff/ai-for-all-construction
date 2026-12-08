@@ -23,14 +23,14 @@ def render():
         evidence = {row["id"]: row for row in csv.DictReader(csv_file)}
 
     figure = plt.figure(figsize=(7.7, 5.5), facecolor="white")
-    figure.text(.035, .939, "How much takeoff time did AI save?", fontsize=21,
+    figure.text(.035, .939, "How long did the takeoffs take?", fontsize=21,
                 color=INK, weight="bold")
-    figure.text(.035, .885, "Published comparisons record selected tasks and review steps.",
+    figure.text(.035, .885, "One first-time operator completed the first three cases using both tools.",
                 color=SECONDARY, fontsize=11)
 
-    bars = figure.add_axes([.385, .415, .44, .40])
+    bars = figure.add_axes([.385, .406, .44, .415])
     bars.set_xlim(0, 170)
-    bars.set_ylim(-.52, 2.53)
+    bars.set_ylim(-.5, 3.5)
     bars.set_yticks([])
     bars.set_xticks([0, 40, 80, 120, 160])
     bars.tick_params(axis="x", length=0, pad=4, labelsize=8, colors=SECONDARY)
@@ -41,12 +41,12 @@ def render():
     bars.text(1.09, 1.04, "Time saved", fontsize=9, weight="bold", color=INK,
               transform=bars.transAxes)
 
-    figure.legend(handles=[Patch(facecolor=BASELINE, label="Digital manual baseline"),
+    figure.legend(handles=[Patch(facecolor=BASELINE, label="Manual software¹"),
                            Patch(facecolor=ASSISTED, label="Togal.AI")],
                   frameon=False, ncol=2, loc="center left", bbox_to_anchor=(.38, .843),
                   fontsize=9, labelcolor=INK, handlelength=1.05, columnspacing=1.5)
 
-    for case_id, y in [("fire-station", 2), ("hotel", 1), ("classroom", 0)]:
+    for case_id, y in [("fire-station", 3), ("hotel", 2), ("ceiling-control", 1), ("classroom", 0)]:
         row = evidence[case_id]
         baseline = float(row["baseline_min"])
         assisted = float(row["assisted_min"])
@@ -61,24 +61,15 @@ def render():
         x = -.795
         y_transform = bars.get_yaxis_transform()
         notes = {
-            "fire-station": ["Two plans · AI + adjustments", "Marulanda et al. · On-Screen Takeoff"],
-            "hotel": ["Two plans · both tools adjusted", "Marulanda et al. · On-Screen Takeoff"],
-            "classroom": ["Group means · four flooring types", "Zhao et al. · Bluebeam Revu 20"],
+            "fire-station": f"After adjustments · Togal’s {evidence['togal-headline']['reported_saving_high_pct']}% headline",
+            "hotel": "Two plans · both tools adjusted",
+            "ceiling-control": "Mostly manual · practice may contribute",
+            "classroom": "Initial tool assigned by course section",
         }
-        bars.text(x, y + .29, row["case"], va="center", transform=y_transform, fontsize=11.2,
+        bars.text(x, y + .17, row["case"], va="center", transform=y_transform, fontsize=11,
                   color=INK, weight="bold")
-        for offset, note in zip([.045, -.135], notes[case_id]):
-            bars.text(x, y + offset, note, va="center", transform=y_transform, fontsize=8.7,
-                      color=SECONDARY)
-        if case_id == "fire-station":
-            headline = evidence["togal-headline"]["reported_saving_high_pct"]
-            detail = f"Togal’s {headline}% headline uses this case."
-        elif case_id == "classroom":
-            detail = f"Check + sum: {row['assisted_check_min']} min AI / {row['baseline_check_min']} manual"
-        else:
-            detail = ""
-        bars.text(x, y - .315, detail, va="center", transform=y_transform, fontsize=8.7,
-                  color=ASSISTED)
+        bars.text(x, y - .16, notes[case_id], va="center", transform=y_transform, fontsize=8.7,
+                  color=SECONDARY)
 
     figure.add_artist(plt.Line2D([.035, .965], [.323, .323], color=RULE, linewidth=.8))
     figure.text(.035, .269, "Bobyard’s reported savings", fontsize=13, color=INK, weight="bold")
@@ -94,7 +85,7 @@ def render():
                 color=SECONDARY, fontsize=9)
     figure.text(.49, .132, "Bobyard-published customer report · review unclear",
                 color=SECONDARY, fontsize=9)
-    figure.text(.035, .063, "Independent Bobyard timing through correction was unavailable in the sources reviewed.",
+    figure.text(.035, .063, "¹ On-Screen Takeoff for the first three cases, Bluebeam for the classroom study.",
                 color=SECONDARY, fontsize=9)
 
     output = HERE / "figures" / "claim-comparison"

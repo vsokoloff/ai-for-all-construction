@@ -1,0 +1,4 @@
+finish,items,below_reference,within_5_pct,median_absolute_error_pct
+Exterior Finishes,5,2,4,1.69
+Floor Finishes,5,5,4,3.49
+Ceiling Finish,5,5,1,5.49

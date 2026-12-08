@@ -21,9 +21,9 @@ University of Chicago}
 
 \begin{abstract}
 How closely do claims about AI in preconstruction match what researchers measure and contractors
-experience? At Thurston Hall, Togal.AI reported lower quantities than the contractor on 12 of 15 area
-items. An exploratory exact sign test gave $p=0.035$ two-sided under independent, equally likely
-error directions. The only length item, base finish, was 79\% below the reference. These results
+experience? At Thurston Hall, one of five ceiling finish quantities from Togal.AI fell within
+5\% of the contractor's reference, compared with four of five floor finishes and four of five
+exterior finishes. The only length item, base finish, was 79\% below the reference. These results
 suggest a risk of underpricing affected bid lines if the quantities go uncorrected. On two fire
 station plans, Togal took 37 minutes including adjustments, compared with 155 minutes in On-Screen
 Takeoff. Bobyard customer accounts leave review time unclear. In the design case, Urbex and
@@ -59,7 +59,9 @@ analytics team. The December 3, 2026 demonstration included Urbex co-founder Ale
 team member Nicolás, and Umaña Ramírez from Constructora Bolívar. Veronica
 asked how the assistant used parcel context and what the connector would return. The two design
 accounts come from Granola meeting notes \citep{gallego,urbex}. Our reanalysis uses 29 published
-quantity pairs \citep{sadeh}. All takeoff timings come from cited studies and accounts. We set aside
+quantity pairs \citep{sadeh}. We grouped area differences by finish type and applied an illustrative
+5\% review cutoff. An exploratory sign test for 12 of 15 quantities below reference gives
+$p=0.0352$ two-sided under independent, equally likely directions. Items on one building can share errors. All takeoff timings come from cited studies and accounts. We set aside
 an earlier classroom trial because timing students would combine learning to estimate with the
 effect of the software. A field comparison would use professional estimators and an independently
 checked reference takeoff.
@@ -75,16 +77,16 @@ checked reference takeoff.
 \label{fig:claim-comparison}
 \end{figure}
 
-\textbf{What happened after the first click?} On the two fire station plans, Togal took 48.70 and
+\textbf{What happened after the first click?} One first-time operator used both tools. On the two fire station plans, Togal took 48.70 and
 23.28 seconds to generate its first quantities. Together that is 1.20 minutes. The published
 time through adjustments was 37 minutes, leaving about 35.8 minutes after generation, or 97\% of
 the assisted total. That remainder includes the operator's work on the output; the authors did
 not separately time every review activity. Even counting that work, the operator saved about
 118 minutes against the 155-minute manual baseline. Togal's 76\% headline describes these
-same two plans. In a mostly manual ceiling-plan control, the authors attributed the smaller
-time difference to practice \citep{marulanda,togalKansas}.
+same two plans. On a mostly manual ceiling-plan control, the times were 16.70 versus 21.67 minutes.
+The authors suggest practice may explain some of that difference \citep{marulanda,togalKansas}.
 
-A separate classroom study compared flooring takeoffs. Groups using Togal averaged 38.78 minutes
+In a flooring study, 60 students worked in groups of three, with initial tool assignment by course section. Groups using Togal averaged 38.78 minutes
 versus 79.70 with Bluebeam. Both totals included a simulated change order and a check-and-sum step
 that averaged 4.15 versus 8.90 minutes. That step accounts for 4.75 of the 40.92 minutes saved
 (11.6\%), leaving 36.17 minutes of the difference in other tasks. The accuracy difference was inconclusive
@@ -99,21 +101,21 @@ that threshold. The account does not pair its before and after times job by job.
 
 \clearpage
 
-\subsection{Area quantities tended to come in low}
+\subsection{Ceiling finishes exceeded the review cutoff most often}
 
-\citet[Table 1]{sadeh} published 29 contractor--Togal.AI quantity pairs from the
-same Thurston Hall architectural drawings. We calculated each signed difference as
-$100\,(Q_{\mathrm{Togal}}-Q_{\mathrm{contractor}})/Q_{\mathrm{contractor}}$. Togal came in below the
-contractor on 12 of 15 area items, including all five floor finishes and all five ceiling finishes.
-The median signed area difference was $-3.38\%$. An exploratory exact sign test gives $p=0.0176$
-one-sided and $p=0.0352$ two-sided under independent, equally likely error directions. The pattern is
-suggestive because items from one building can share sources of error.
+At Thurston Hall, one of five ceiling finishes agreed with the contractor within 5\%, compared
+with four of five floor finishes and four of five exterior finishes. Median absolute differences
+were 5.49\% for ceilings, 3.49\% for floors and 1.69\% for exterior finishes. The source ranks
+\emph{signed} deviations by finish type. Our cutoff uses their magnitude, calculated as
+$100\,|Q_{\mathrm{Togal}}-Q_{\mathrm{contractor}}|/Q_{\mathrm{contractor}}$.
+All five ceiling items, all five floor items and two exterior items came in below the contractor
+\citep[Table 1]{sadeh}.
 
 \begin{figure}[!ht]
 \centering
-\includegraphics[width=\linewidth]{quantity-agreement.pdf}
-\caption{Agreement with the contractor's takeoff at the 5\% cutoff. Source \citep[Table 1]{sadeh}.}
-\label{fig:quantity-agreement}
+\includegraphics[width=\linewidth]{area-direction.pdf}
+\caption{Signed area differences by finish type. Source \citep[Table 1]{sadeh}.}
+\label{fig:area-direction}
 \end{figure}
 
 Base finish, the sole length item, was about 10,279 feet short (79.2\%). All ten window counts
@@ -123,11 +125,11 @@ shortfalls lower the affected bid lines and can leave too little budget if the c
 The contractor reference can contain error, and the source gives no unit prices or bid outcomes
 \citep[Table 1]{sadeh}.
 
-\paragraph{What did review buy?} The hotel case provides both first-pass and adjusted values.
-Against the final On-Screen Takeoff reference, three of five classifications were within 5\%
-initially and all five were within 5\% after adjustments. Corrections were included in both totals of
-21.54 minutes in Togal and 64.65 minutes in On-Screen Takeoff across two plans
-\citep[Tables 6--7]{marulanda}.
+\paragraph{What did review buy?} On two hotel plans, three of five initial Togal quantities and
+all five adjusted quantities fell within 5\% of the final On-Screen Takeoff reference. The operator
+corrected that reference after finding discrepancies during the Togal review. Table~\ref{tab:hotel}
+shows agreement after reconciliation. Independent accuracy remains unknown. Elapsed times including
+adjustments were 21.54 minutes with Togal and 64.65 with On-Screen Takeoff \citep[Tables 6--7]{marulanda}.
 
 \begin{table}[!ht]
 \centering\small
@@ -145,6 +147,10 @@ Single-swing doors & 3.3\% & 0.0\% \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+In a separate bridge research system, two professionals checked extracted parameters on 18 drawing
+sets. Verification averaged 175 seconds per set, and mean concrete-volume error fell from 23.94\%
+to 2.98\%. These timings cover the bridge system's verification step \citep[Table 4]{liBridge}.
 
 \clearpage
 

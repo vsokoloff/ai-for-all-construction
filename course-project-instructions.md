@@ -1,6 +1,6 @@
 # CMSC 13000 team-project instructions
 
-Copy of the prompt pasted into [Project Research Plan](https://chatgpt.com/c/6ac960a5-5fd8-83ea-ac7c-aca0e55f26d5).
+Copy of the course project prompt used by the team.
 
 ### CS13000 Team Project 
 

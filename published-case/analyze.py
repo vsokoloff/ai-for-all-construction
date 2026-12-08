@@ -62,12 +62,30 @@ def analyze(rows):
     return details, summaries
 
 
+def area_finish_summary(rows):
+    by_finish = {}
+    for row in rows:
+        if row["unit"] == "SF":
+            by_finish.setdefault(row["category"], []).append(signed_deviation(row))
+    return [
+        {
+            "finish": finish,
+            "items": len(errors),
+            "below_reference": sum(error < 0 for error in errors),
+            "within_5_pct": sum(abs(error) <= 5 for error in errors),
+            "median_absolute_error_pct": pct(median(map(abs, errors))),
+        }
+        for finish, errors in by_finish.items()
+    ]
+
+
 def main():
     with (HERE / "thurston-hall-table-1.csv").open(newline="", encoding="utf-8") as file:
         rows = list(csv.DictReader(file))
     details, summary = analyze(rows)
     write_csv(HERE / "line-item-results.csv", details)
     write_csv(HERE / "summary-by-unit.csv", summary)
+    write_csv(HERE / "area-by-finish.csv", area_finish_summary(rows))
     print("Unit  Items  Exact  Within 2%  Within 5%  Within 10%")
     for row in summary:
         measures = [row[key] for key in ("rows", "exact", "within_2_pct", "within_5_pct", "within_10_pct")]
