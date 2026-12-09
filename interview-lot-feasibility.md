@@ -1,6 +1,6 @@
 # Lot feasibility and early design interview
 
-Source: Granola meeting notes supplied by Veronica Sokoloff Cortes for November 23, 2026. [Granola meeting](https://notes.granola.ai/t/adad8f9c-7395-44fd-8016-fb1eaff28dc7)
+Source: Granola meeting notes supplied by Veronica Sokoloff Cortes for November 23, 2026. [Cleaned lot-feasibility interview summary](interviews/juan-carlos-gallego.md)
 
 ## Context
 

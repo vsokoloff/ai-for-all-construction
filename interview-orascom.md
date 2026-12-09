@@ -1,6 +1,6 @@
 # Orascom Construction interview
 
-This memo draws on the November 19, 2026 client meeting summary and the Granola transcript excerpts supplied by Veronica Sokoloff Cortes. Granola groups the call audio under one label, so the report attributes claims to the interview without naming individual speakers. Times below are meeting-local. [Granola meeting](https://notes.granola.ai/t/850ac94c-7c09-49d1-9da9-aa1b95dca3ae)
+This memo draws on the November 19, 2026 client meeting summary and the Granola transcript excerpts supplied by Veronica Sokoloff Cortes. Granola groups the call audio under one label, so the report attributes claims to the interview without naming individual speakers. Times below are meeting-local. [Cleaned Orascom interview summary](interviews/orascom-construction.md)
 
 ## Bobyard proof of concept
 

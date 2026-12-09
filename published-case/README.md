@@ -13,13 +13,13 @@ Run `python3 analyze.py` to reproduce the exploratory exact sign test for area i
 - [Editable Excel analysis](thurston-hall-analysis.xlsx) contains all 29 published pairs, row-level formulas, and both charts.
 - [Source quantities](thurston-hall-table-1.csv) contain the contractor and Togal.AI values from Table 1 in original order, with a numbered row for cross-checking.
 - [Line-item results](line-item-results.csv) show the difference in original units, signed and absolute percentage deviations, and whether each item exceeds a 5% review threshold.
-- [Summary by unit](summary-by-unit.csv) can be opened in Numbers, Excel, or a text editor. To recreate both outputs from the source CSV, open a terminal in this folder and run `python3 analyze.py`. The script uses Python's standard library.
+- [Summary by unit](summary-by-unit.csv) can be opened in Numbers, Excel, or a text editor. [Area by finish](area-by-finish.csv) reports the share within 5% as a count and denominator, the number below reference, and median absolute deviation. To recreate these outputs from the source CSV, open a terminal in this folder and run `python3 analyze.py`. The script uses Python's standard library.
 
 For each row, calculate **100 × (Togal.AI − contractor) ÷ contractor**. Take the absolute value when applying a threshold. In Excel, enter `=(F2-E2)/E2` in G2, format the column as Percentage, and fill down to row 30. The analysis uses the unrounded deviations for threshold decisions.
 
 ## Comparison of time-saving claims
 
-The [time comparison](figures/claim-comparison.pdf) draws on two academic studies, Togal’s summary of the fire station case, Bobyard’s product page, and Elite Landscaping’s reported times. The [source CSV](takeoff-time-evidence.csv) records the original numbers, units, comparison software, timing boundaries, and URLs. Run `python3 plot_takeoff_time_evidence.py` to rebuild the figure. The [report](../paper/report.pdf) relates these timings to the accuracy results below.
+The [time comparison](figures/claim-comparison.pdf) draws on two academic studies, Togal’s summary of the fire station case, Bobyard’s product page, and Elite Landscaping’s reported times. The [source CSV](takeoff-time-evidence.csv) records the original numbers, units, comparison software, timing boundaries, and URLs. The mostly manual ceiling control took 16.70 versus 21.67 minutes. The authors suggest practice could account for some of the difference. Run `python3 plot_takeoff_time_evidence.py` to rebuild the figure. The [report](../paper/report.pdf) relates these timings to the accuracy results below.
 
 ## Which claims do the numbers support?
 
@@ -29,7 +29,7 @@ Two additional calculations use the existing data. In the classroom study, (8.90
 
 ## What changed during review?
 
-The [hotel source quantities](hotel-review.csv) reproduce all five classifications in Table 7 of Marulanda and colleagues. For each stage, calculate 100 × |Togal − final On-Screen Takeoff| / final On-Screen Takeoff. Applying the same 5% cutoff to both stages gives 3/5 before adjustment and 5/5 afterward. Both tools could receive corrections. The comparison measures agreement with the final digital reference. [Primary study, Tables 6–7](https://simplarfoundation.org/wp-content/uploads/2025/12/Togal.AI-vs-On-Screen-Takeoff.pdf#page=13)
+The [hotel source quantities](hotel-review.csv) reproduce all five classifications in Table 7 of Marulanda and colleagues. For each stage, calculate 100 × |Togal − final On-Screen Takeoff| / final On-Screen Takeoff. Applying the same 5% cutoff to both stages gives 3/5 before adjustment and 5/5 afterward. The operator corrected the On-Screen Takeoff reference after finding discrepancies while adjusting Togal. The five final agreements therefore reflect reconciliation between tools. An independent accuracy check would require a separately established reference. [Primary study, Tables 6–7](https://simplarfoundation.org/wp-content/uploads/2025/12/Togal.AI-vs-On-Screen-Takeoff.pdf#page=13)
 
 For the fire station, Tables 3–4 give first results in 48.70 and 23.28 seconds. Subtracting their sum in minutes from Table 2’s rounded 37 minutes gives about 35.8 minutes after initial generation. Subtracting 37 from the 155-minute manual baseline gives 118 minutes saved across the two sheets. [Primary study, Tables 2–4](https://simplarfoundation.org/wp-content/uploads/2025/12/Togal.AI-vs-On-Screen-Takeoff.pdf#page=9)
 

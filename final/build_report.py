@@ -20,7 +20,7 @@ def main():
         for name in ("report.tex", "references.bib", "math_commands.tex",
                      "iclr2027_conference.sty", "iclr2027_conference.bst"):
             archive.write(here / name, name)
-        for name in ("claim-comparison.pdf", "quantity-agreement.pdf", "claim-support.pdf"):
+        for name in ("claim-comparison.pdf", "area-direction.pdf", "claim-support.pdf"):
             archive.write(here.parent / "published-case" / "figures" / name, f"figures/{name}")
 
 

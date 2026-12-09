@@ -5,7 +5,7 @@ University of Chicago · CMSC 13000, AI for All · Autumn 2026
 
 ## Abstract
 
-At Thurston Hall, Togal.AI reported lower quantities than the contractor for 12 of 15 area items. An exploratory exact sign test gave p = 0.035 two-sided under independent, equally likely error directions. The single length item, base finish, was 79% below the contractor’s quantity. These results suggest a risk of carrying too little material into a bid at fixed unit prices. Our reanalysis covers one building and does not measure bid prices. In a separate two-plan study, Togal.AI took 37 minutes including adjustments versus 155 with On-Screen Takeoff. Bobyard customers reported faster takeoffs, with limited detail on review time.
+At Thurston Hall, only one of five ceiling finish quantities from Togal.AI fell within 5% of the contractor’s reference, compared with four of five floor finishes and four of five exterior finishes. Twelve of the 15 quantities were lower than the reference. The single length item, base finish, was 79% below the contractor’s quantity. These results suggest a risk of carrying too little material into a bid at fixed unit prices. Our reanalysis covers one building and does not measure bid prices. In a separate two-plan study, Togal.AI took 37 minutes including adjustments versus 155 with On-Screen Takeoff. Bobyard customers reported faster takeoffs, with limited detail on review time.
 
 **Keywords** · Quantity takeoff, construction estimating, preconstruction, artificial intelligence
 
@@ -25,7 +25,7 @@ Marulanda and colleagues compared Togal.AI with On-Screen Takeoff on selected ar
 
 **Timing evidence.** For each comparison we recorded the task, baseline, and stopping point. We distinguished time to the first automated output, time including checks or manual adjustments, and time through final bid approval. A step absent from the source remains unknown. For comparisons with two reported durations we calculated time saved as 100 × (manual minutes − assisted minutes) ÷ manual minutes. We treated the Togal fire-station headline and its source study as one observation [1–2]. The review uses the team's documented sources and is descriptive. We report individual cases because they differ in scope and timing.
 
-**Quantity agreement.** We used the 29 contractor–Togal.AI pairs in Sadeh and colleagues' Table 1 [3]. Signed deviation is 100 × (Togal.AI − contractor) ÷ contractor. By measurement type, we report signed and absolute deviations, exact matches, and the shares within 2%, 5%, and 10% before rounding. For the area items, we used an exploratory exact sign test that excludes ties. Its null assumes independent items and an equal chance of deviating above or below the contractor reference.
+**Quantity agreement.** We used the 29 contractor–Togal.AI pairs in Sadeh and colleagues' Table 1 [3]. Signed deviation is 100 × (Togal.AI − contractor) ÷ contractor. By measurement type, we report signed and absolute deviations, exact matches, and the shares within 2%, 5%, and 10% before rounding. For the area items, we used an exploratory exact sign test that excludes ties. Under independent, equally likely directions, 12 of 15 below reference gives a two-sided p = 0.0352. The items share one building and may share error sources. We therefore describe how often each finish type falls within an illustrative 5% band and how far it differs in either direction.
 
 **Practitioner evidence.** We drew on three conversations. In the November 19, 2026 Orascom Construction interview, we asked about manual takeoff time, estimator checks, and the planned Bobyard pilot’s acceptance criteria. Granola notes and transcript excerpts identify the contractor but group speakers under one label, leaving the participant count and individual job titles unverified [6].
 
@@ -47,19 +47,19 @@ We rely on published timing comparisons for takeoff performance. The team set as
 
 ![Figure 1. Published takeoff timings and Bobyard's vendor-reported figures. The Togal fire-station headline uses the same case as the first comparison. Sources [1–2, 4–5, 10].](../published-case/figures/claim-comparison.png)
 
-The two fire station plans in Marulanda and colleagues' study took 37 minutes in Togal.AI, including manual adjustments, versus 155 minutes in On-Screen Takeoff. On the second sheet alone, initial processing took 23 seconds. The software missed a roof projection and counted some windows as doors. The corrected takeoff took 22 minutes. On two hotel plans, both workflows included adjustments. On a mostly manual ceiling plan, the authors attributed the smaller time difference to practice [1–2].
+One first-time operator used both tools in Marulanda and colleagues’ study. Across two fire-station plans, Togal.AI generated initial quantities in 1.20 minutes and took 37 minutes through adjustment, versus 155 minutes with On-Screen Takeoff. About 35.8 minutes elapsed after generation. The study did not time each review activity. On the mostly manual ceiling-plan control, the elapsed times were 16.70 and 21.67 minutes, respectively. The authors suggest that practice may explain part of that difference [1–2].
 
-In the classroom flooring study, groups using Togal averaged 38.78 minutes versus 79.70 with Bluebeam. Both totals included a simulated change order and a check-and-sum step that averaged 4.15 versus 8.90 minutes. The accuracy difference was inconclusive [10, Table 1].
+In the classroom study, 60 students worked in groups of three. Initial software assignment followed course section. Groups averaged 38.78 minutes with Togal and 79.70 with Bluebeam, including a simulated change order and a check-and-sum step (4.15 versus 8.90 minutes). The accuracy difference was inconclusive [10, Table 1].
 
 Bobyard advertises a 50–90% time saving that it says varies with trade, drawing quality, and review effort. Elite Landscaping reported 20–30 minutes with Bobyard for takeoffs that previously took four to six hours. The vendor-published account leaves the comparison's stopping rule and correction time unspecified [4–5].
 
 <!-- pagebreak -->
 
-### 5.2 Area quantities tended to come in low
+### 5.2 Ceiling finishes exceeded the review cutoff most often
 
-Togal.AI came in below the contractor on 12 of 15 area items, including all five floor finishes and all five ceiling finishes. The median signed area deviation was −3.38%. Under the sign test's assumptions, the chance of 12 or more below reference was 1.76% (one-sided p = 0.0176, two-sided p = 0.0352). The calculation is suggestive because the items come from one project and can share sources of error [3].
+Using an illustrative ±5% cutoff, only one of five ceiling finishes agreed with the contractor at Thurston Hall. Four of five floor finishes and four of five exterior finishes met that cutoff. The median absolute differences were 5.49% for ceilings, 3.49% for floors, and 1.69% for exterior finishes. Sadeh and colleagues ranked signed deviations by finish type. Our comparison measures distance from the reference in either direction. All five ceiling and all five floor items were lower than the contractor’s quantities, compared with two of five exterior items [3].
 
-![Figure 2. Each bar shows one area item’s signed percentage deviation from the contractor’s quantity. Source [3, Table 1].](../published-case/figures/area-direction.png)
+![Figure 2. Signed percentage difference from the contractor by finish type. Bars inside the shaded band fall within 5% of the reference. Source [3, Table 1].](../published-case/figures/area-direction.png)
 
 Base finish, the only length item, came in at 2,699.32 ft versus 12,978 ft, a shortfall of 10,278.68 ft (79.20%). Window counts matched exactly for all 10 types. Two of three door counts differed, including one overcount of 10 versus six. The 20 of 29 items within 5% measure agreement across the whole list and leave the direction and magnitude of individual discrepancies unstated [3].
 
@@ -70,6 +70,8 @@ Base finish, the only length item, came in at 2,699.32 ft versus 12,978 ft, a sh
 | Count | 11/13 | 11/13 | 11/13 | 12/13 |
 | Area | 0/15 | 5/15 | 9/15 | 13/15 |
 | Length | 0/1 | 0/1 | 0/1 | 0/1 |
+
+**Hotel cross-check.** On two hotel plans, three of five initial Togal quantities were within 5% of the final On-Screen Takeoff quantities. All five met that cutoff after adjustment. The operator also corrected the manual reference after finding discrepancies during the Togal review. The final agreement therefore measures reconciliation between workflows. Independent accuracy remains unknown [1, Tables 6–7].
 
 ### 5.3 Synthetic pilot
 
@@ -82,6 +84,8 @@ One GPT-6.1 Terra invocation returned all 12 reference quantities exactly on the
 ### 6.1 Implications for estimating teams
 
 At fixed positive unit prices, an understated quantity lowers the corresponding bid line if it goes uncorrected. A contractor awarded the job could then have less money budgeted for that item than the work requires. Thurston Hall gives no unit prices or bid outcomes, so the cash exposure remains unknown. The fire station and classroom studies show that time savings can survive some review steps [1, 3, 10].
+
+Li and colleagues measured the cost of checking a separate research system for concrete bridge quantities. Two bridge design professionals reviewed the same 18 drawing sets. Verification averaged 175 seconds per set, and mean concrete-volume error fell from 23.94% before review to 2.98% afterward. These times cover verification of extracted parameters in the bridge system. Its results cannot establish how long Bobyard or Togal takes through bid approval [18, §3.4].
 
 Orascom estimated that surveying used roughly 30% of pricing labor and could take about eight weeks on a fully designed 500–1,000 drawing project in a favorable case. It described checking roughly 10% of a third-party takeoff and proposed a Bobyard target of 98% accuracy within 48 hours. Coastal reported 97% with prior software and 98% with Togal. Neither account defines the denominator or tolerance, and Orascom’s pilot outcome remains unverified [6, 11].
 
@@ -128,3 +132,4 @@ For takeoff, we would test a frontier model, a smaller open-weight base model, a
 15. Library of Congress. Historic American Buildings Survey drawings for Matsell Cottage, 182 Zane Street, 19 Winters Lane, and the Lockmaster's House at Lock and Dam No. 11. [Survey citations and paired trial protocol](https://github.com/vsokoloff/ai-for-all-construction/tree/main/benchmark/real-drawings#drawing-sources)
 16. Handoff. (2026). Handoff-H1: An Orchestrated Vision-Agent System for Material Quantity Takeoff from Construction Blueprints. [Preprint, Table 1 and limitations](https://arxiv.org/html/2608.15032v1)
 17. Su, S., Zhu, K., Xiao, E., Alur, R., & Kang, D. (2026). Learning to Replicate Expert Judgment in Financial Tasks. Bridgewater AIA Labs, in collaboration with Thinking Machines Lab. [Study and training recipe](https://thinkingmachines.ai/news/learning-to-replicate-expert-judgment-in-financial-tasks/)
+18. Li, Y., Tian, B., Liu, Q., Zhao, Y., Liu, B., Yu, J., Gong, X., Qian, W., & Chen, W. (2026). A Knowledge-Driven Intelligent Agent for Automated Quantity Checking of Concrete Bridge Structures. *Applied Sciences*, 16(18), 9366. [Verification experiment, section 3.4](https://doi.org/10.3390/app16189366)
