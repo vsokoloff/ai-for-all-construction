@@ -33,7 +33,3 @@ At 08:53:52–08:55:15, a speaker gave a qualified secondhand account of a U.S. 
 - A reporting tool turns plain-English requests into database queries for custom dashboards.
 - The interview described these three tools as using existing enterprise GPT and Claude models. Orascom discussed fine-tuning as a future direction. Bobyard's vendor-side adaptation was discussed separately.
 - The Contracts and Claims team had used Legora for about eight months and grown from two seats to seven, adding five in August. The tool was loaded with the team's evolving contracts and claims playbook. Legal was still evaluating it. The interview described a possible in-house alternative for wider use, with Legora retained for senior contracts staff.
-
-## Follow-up recorded in the interview
-
-Orascom would share how the proof of concept went, and Samih planned to visit Cairo in January. The most useful outcome data for the class project would be the observed accuracy by type of takeoff, how the company calculated it, and the AI-assisted time including setup, review, and correction. To estimate time savings, pair that result with the manual takeoff for the same drawing package and scope. Record elapsed time and estimator labor hours for each workflow. The eight-week interview estimate is context for bid deadlines.
