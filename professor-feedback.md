@@ -1,6 +1,6 @@
 # Professor feedback notes
 
-Notes pasted into [Update report draft](https://chatgpt.com/c/6aeba6c9-c3e8-83e9-83bd-44acf29e7045). The [Granola link](https://notes.granola.ai/t/31fe3a13-fef8-4f1d-862a-8400149e5d20) was inaccessible during this retrieval.
+Notes from the team's meeting with the course professor about project scope and methodology.
 
 ```text
 Research Focus and Scope
